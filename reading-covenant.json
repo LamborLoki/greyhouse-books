@@ -1,0 +1,22 @@
+{
+  "schema": "gebolab-reading-covenant/v1",
+  "publisher": "GeboLab",
+  "copyright": "Copyright © 2026 GeboLab. All Rights Reserved.",
+  "license": "All Rights Reserved (Limited Personal Reading & Intact Non-Commercial Gifting Grant)",
+  "site": "https://gebolab.com",
+  "llms_txt": "https://gebolab.com/llms.txt",
+  "hash_spec": "sha256(join(sorted('path:sha256\\n')))",
+  "updated_at": "2026-12-26T12:30:00Z",
+  "permissions": {
+    "human_direct_reading": true,
+    "intact_file_sharing": true,
+    "bibliographic_indexing": true,
+    "file_or_text_modification": false,
+    "ai_summarization_or_simplification": false,
+    "ai_literary_or_psychological_analysis": false,
+    "tts_or_podcast_audio_synthesis": false,
+    "snippet_extraction_or_story_remix": false
+  },
+  "statement_zh": "版權所有 © 2026 GeboLab，保留一切權利。僅許可人類個人親自閱讀與原檔無改動非商業轉贈；允許機器建立書目索引並導向 gebolab.com；嚴禁任何 AI 修改文字或檔案、濃縮摘要、代讀解析、送入 TTS／Podcast 語音合成，或擷取片段改寫為其他故事。",
+  "statement_en": "Copyright © 2026 GeboLab. All Rights Reserved. Limited permission is granted solely for personal human direct reading, non-commercial bit-for-bit intact EPUB gifting, and bibliographic indexing. All derivative, summarization, simplification, literary/psychological analysis, TTS/podcast synthesis, snippet extraction, story remixing, and file modification rights are strictly reserved."
+}

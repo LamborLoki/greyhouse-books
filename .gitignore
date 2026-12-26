@@ -1,0 +1,4 @@
+/epub/
+*.epub
+.DS_Store
+Thumbs.db
