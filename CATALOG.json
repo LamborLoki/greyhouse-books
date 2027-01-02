@@ -1,7 +1,7 @@
 {
   "schema": "gebo-catalog/v2",
   "name": "GeboLab Unabridged Public-Domain Translations",
-  "count": 418,
+  "count": 524,
   "origin_url": "https://gebolab.com/books/",
   "llms_txt_url": "https://gebolab.com/llms.txt",
   "license": "Copyright © 2026 GeboLab. All Rights Reserved. (Limited Personal Reading & Intact Non-Commercial Gifting Grant)",
@@ -47,6 +47,28 @@
       "content_merkle_sha256": "e6b5efe224c785b60185a05c74a0def47ec7c5b3fd5cf34a13df3a3450f16d7d",
       "download_url": "https://assets.gebolab.com/books/epub/az000019.epub",
       "origin_url": "https://gebolab.com/books/az000019/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "AZ000028_舞會_Gemini.epub",
+      "title": "舞會",
+      "creator": "芥川龍之介",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000879/card28.html",
+      "description": "一朵在鹿鳴館夜空綻放的煙火，照亮了十七歲少女眼中的開化時代，也映出華麗舞廳背後一閃即逝的微光。",
+      "bytes": 942192,
+      "kb": 920.1,
+      "sha256": "83d2c1d284873c54627d4f42faf6497d87b98cb4923dfe197b21d4ee3ef6628a",
+      "content_merkle_sha256": "9c25c052ab653fd26ab30507b220635b61dce87396308db41e394db8aa64288b",
+      "download_url": "https://assets.gebolab.com/books/epub/az000028.epub",
+      "origin_url": "https://gebolab.com/books/az000028/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -139,6 +161,50 @@
       "has_cover": true
     },
     {
+      "file": "AZ000098_蜜柑_Gemini.epub",
+      "title": "蜜柑",
+      "creator": "芥川龍之介",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000879/card98.html",
+      "description": "一趟尋常的冬日上行火車，裝著一個旁觀者對人世全部的倦怠與偏見。",
+      "bytes": 827475,
+      "kb": 808.1,
+      "sha256": "3257322f903f9db1a37f2839cf70fec61d74127c6ba5511b0708ca2597808f04",
+      "content_merkle_sha256": "434d0a8167cbd12fed3ffd272a2bd8afea50f80ae7bcffc804a6a63b9d48dc4a",
+      "download_url": "https://assets.gebolab.com/books/epub/az000098.epub",
+      "origin_url": "https://gebolab.com/books/az000098/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "AZ000100_桃太郎_Gemini.epub",
+      "title": "桃太郎",
+      "creator": "芥川龍之介",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000879/card100.html",
+      "description": "當家喻戶曉的斬鬼英雄翻面示人，童話裡的正義出征還剩下什麼？",
+      "bytes": 759689,
+      "kb": 741.9,
+      "sha256": "015653e466168694cab23e583bbfa7b5b18cb78bb0b2f3aa1d05e205ac8ad6a7",
+      "content_merkle_sha256": "93ba5c197b3e69e289d2d53a89ade82549c3a94917865a94687918e986e6726d",
+      "download_url": "https://assets.gebolab.com/books/epub/az000100.epub",
+      "origin_url": "https://gebolab.com/books/az000100/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "AZ000127_羅生門.epub",
       "title": "羅生門",
       "creator": "芥川龍之介",
@@ -155,6 +221,50 @@
       "content_merkle_sha256": "13a42869081dcc1ccd2ca4f993fa420178bd70068fb05a5c4e431363a5ba1d57",
       "download_url": "https://assets.gebolab.com/books/epub/az000127.epub",
       "origin_url": "https://gebolab.com/books/az000127/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "AZ000228_水泥桶裡的信_Gemini.epub",
+      "title": "水泥桶裡的信",
+      "creator": "葉山嘉樹",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000031/card228.html",
+      "description": "一個釘得死死的小木盒，打破了長達十一個小時、連挖鼻孔空檔都沒有的倒水泥苦工。",
+      "bytes": 833938,
+      "kb": 814.4,
+      "sha256": "8daae4913a8611a0801c1e8a65e56cf7fde6cf61a453af9bf94fc1ffc99c1f02",
+      "content_merkle_sha256": "0508c4f73e72fd70eb5475c00ce29a850de304249da3e34f00cbfc55f21cc648",
+      "download_url": "https://assets.gebolab.com/books/epub/az000228.epub",
+      "origin_url": "https://gebolab.com/books/az000228/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "AZ000253_十二月八日_Gemini.epub",
+      "title": "十二月八日",
+      "creator": "太宰治",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000035/card253.html",
+      "description": "歷史翻頁的那一天，藏在鄰組長家玄關那排整齊對齊的一升酒瓶裡。",
+      "bytes": 937457,
+      "kb": 915.5,
+      "sha256": "35ee32e0672fe12cd2aefbbaa21cba3fb560918487c7820c70164d6be4e9a273",
+      "content_merkle_sha256": "42acc57e6da392c2453695b6be58d8df72caff5723835d4eb6a400b7f4dd25cc",
+      "download_url": "https://assets.gebolab.com/books/epub/az000253.epub",
+      "origin_url": "https://gebolab.com/books/az000253/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -331,6 +441,28 @@
       "has_cover": true
     },
     {
+      "file": "AZ000308_櫻桃_Gemini.epub",
+      "title": "櫻桃",
+      "creator": "太宰治",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000035/card308.html",
+      "description": "一篇自稱寫夫妻吵架的小說，對話裡卻連一句粗話都沒有。",
+      "bytes": 791045,
+      "kb": 772.5,
+      "sha256": "c69a22b67a44b14a15cc2bd27cc8eb2b87e8d40c3d522581e90c683d24f2064b",
+      "content_merkle_sha256": "eed4620831b8b0b507faa4f01e0416026fc4afefdecc57ec50ae4634e8e827d0",
+      "download_url": "https://assets.gebolab.com/books/epub/az000308.epub",
+      "origin_url": "https://gebolab.com/books/az000308/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "AZ000387_濁江.epub",
       "title": "濁江",
       "creator": "樋口一葉",
@@ -394,6 +526,28 @@
       "has_cover": true
     },
     {
+      "file": "AZ000419_K的昇天_Gemini.epub",
+      "title": "K的昇天",
+      "creator": "梶井基次郎",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000074/card419.html",
+      "description": "在滿月的海灘上凝視自己的影子，是否真的會讓人逆著月光昇向月球？",
+      "bytes": 849676,
+      "kb": 829.8,
+      "sha256": "f66d7c9f28b1009b1c218a8c4453a9b82afdf201e44cd34a9ca51e83b6ea1384",
+      "content_merkle_sha256": "c38de7bdedbaf50d1304f30cbda70e54b42c788710c57c398474eb991a620872",
+      "download_url": "https://assets.gebolab.com/books/epub/az000419-k.epub",
+      "origin_url": "https://gebolab.com/books/az000419-k/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "AZ000424_檸檬_Gemini.epub",
       "title": "檸檬",
       "creator": "梶井基次郎",
@@ -410,6 +564,28 @@
       "content_merkle_sha256": "d59f81e4b1fe06926c553633395516e61c1bdf59ceebe299ed42e38cb0efb8c4",
       "download_url": "https://assets.gebolab.com/books/epub/az000424.epub",
       "origin_url": "https://gebolab.com/books/az000424/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "AZ000427_櫻樹下_Gemini.epub",
+      "title": "櫻樹下",
+      "creator": "梶井基次郎",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000074/card427.html",
+      "description": "當盛開的櫻花美得令人不安，敘事者選擇直視藏在土裡的另一面。",
+      "bytes": 875101,
+      "kb": 854.6,
+      "sha256": "c46660b4d2d9cba90b7768245e0d961f53df0dcf498f29ad2c8d01a8d4cbb823",
+      "content_merkle_sha256": "93ff3d8d123056e0790ddf5a1cf13ec3f8ba6bc2079bd7ebe6d623b997dcefac",
+      "download_url": "https://assets.gebolab.com/books/epub/az000427.epub",
+      "origin_url": "https://gebolab.com/books/az000427/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -545,6 +721,28 @@
       "has_cover": true
     },
     {
+      "file": "AZ000621_名人傳_Gemini.epub",
+      "title": "名人傳",
+      "creator": "中島敦",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000119/card621.html",
+      "description": "把一門技藝練到極致時，人究竟是在精進手中的器物，還是在一點一滴卸下對器物的執著？",
+      "bytes": 988077,
+      "kb": 964.9,
+      "sha256": "6214209b3fc2054cb42b7812e50f46e9a8a3c73a2442ee9ba63e1c1c9e379c65",
+      "content_merkle_sha256": "78290296e1841bb4e9c3213da714beeee722c3c39c30675bcb042f8f152974bc",
+      "download_url": "https://assets.gebolab.com/books/epub/az000621.epub",
+      "origin_url": "https://gebolab.com/books/az000621/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "AZ000624_山月記.epub",
       "title": "山月記",
       "creator": "中島敦",
@@ -583,6 +781,28 @@
       "content_merkle_sha256": "cde2b2d5007acdb01ca19431755b3c16f75b56b236fdf5863d8a6f0d9b130f59",
       "download_url": "https://assets.gebolab.com/books/epub/az000628.epub",
       "origin_url": "https://gebolab.com/books/az000628/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "AZ000637_去買手套_Gemini.epub",
+      "title": "去買手套",
+      "creator": "新美南吉",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000121/card637.html",
+      "description": "一雙還沒買到手的手套，讓森林裡的一對狐狸親子在雪夜裡直面「人類」這道未知的門檻。",
+      "bytes": 788428,
+      "kb": 769.9,
+      "sha256": "0b619c57e95a3dc050599a17e7a5dbdb2baaaa22d750d634582122362a9b9f93",
+      "content_merkle_sha256": "a04fd121188b4606eb73dfdc03ed1830dcff394d0fb140c0c941820552121c56",
+      "download_url": "https://assets.gebolab.com/books/epub/az000637.epub",
+      "origin_url": "https://gebolab.com/books/az000637/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -826,6 +1046,28 @@
       "has_cover": true
     },
     {
+      "file": "AZ001071_寒山拾得_Gemini.epub",
+      "title": "寒山拾得",
+      "creator": "森鷗外",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000129/card1071.html",
+      "description": "當一位只懂科舉與官場禮數的地方長官，懷著「盲目的尊敬」踏上尋訪賢者之路，他真能認出眼前的「道」嗎？",
+      "bytes": 988248,
+      "kb": 965.1,
+      "sha256": "f554cca047e566f05c11549e829bc73651e52b7831e8e28a8d6d442aa9d20738",
+      "content_merkle_sha256": "b552aa24d933866135116138a64f7a29888c3323ce3d23324e1cd921e735b9ff",
+      "download_url": "https://assets.gebolab.com/books/epub/az001071.epub",
+      "origin_url": "https://gebolab.com/books/az001071/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "AZ001076_倫敦塔_Gemini.epub",
       "title": "倫敦塔",
       "creator": "夏目漱石",
@@ -884,6 +1126,28 @@
       "content_merkle_sha256": "564b3e00123d82612bd615cafa6267dc2f60a35062d89295523207a120730280",
       "download_url": "https://assets.gebolab.com/books/epub/az001465.epub",
       "origin_url": "https://gebolab.com/books/az001465/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "AZ001564_滿願_Gemini.epub",
+      "title": "滿願",
+      "creator": "太宰治",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000035/card1564.html",
+      "description": "一聲看似嚴厲的叮嚀背後，藏著鄉間診所裡一段克制而溫柔的等待。",
+      "bytes": 792338,
+      "kb": 773.8,
+      "sha256": "c47d1b961b655eb38b326959cb33f787aec0fd31f1501d06f642c9c65c4d1838",
+      "content_merkle_sha256": "57b2018c0a596a1b21fbc424344c5835adf9b8fb6dd1320c7676d394bdd02b61",
+      "download_url": "https://assets.gebolab.com/books/epub/az001564.epub",
+      "origin_url": "https://gebolab.com/books/az001564/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -949,6 +1213,28 @@
       "content_merkle_sha256": "b697ece4d6a020f3ef869ffbd31d9442519f42868520c77689b211735a247b2e",
       "download_url": "https://assets.gebolab.com/books/epub/az001567.epub",
       "origin_url": "https://gebolab.com/books/az001567/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "AZ001572_I can speak_Gemini.epub",
+      "title": "I can speak",
+      "creator": "太宰治",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000035/card1572.html",
+      "description": "失去歌聲的寫作者，在異鄉寒夜的小巷裡遇見難以忘懷的一幕。",
+      "bytes": 763653,
+      "kb": 745.8,
+      "sha256": "9ba21b2ff9f9a28430d6a51041c522e97a012273fa523b2dcd727c1ce40d1c2b",
+      "content_merkle_sha256": "bbe4892af2dea0cde321dd9335f0bec735f1e271f3a6270ebc354077e9929740",
+      "download_url": "https://assets.gebolab.com/books/epub/az001572-i.epub",
+      "origin_url": "https://gebolab.com/books/az001572-i/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -1232,6 +1518,28 @@
       "has_cover": true
     },
     {
+      "file": "AZ002257_黃金風景_Gemini.epub",
+      "title": "黃金風景",
+      "creator": "太宰治",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000035/card2257.html",
+      "description": "一場跨越二十年的重逢，讓昔日高傲的少爺無處可逃。",
+      "bytes": 856063,
+      "kb": 836.0,
+      "sha256": "6156774c6a93800ae7f33e12d30f263c9f7268c973daad24c060e15e61d7e87c",
+      "content_merkle_sha256": "1deb105f587c9464ec5ad75cd0d9744823afd5cfe45bb090cfdee175253b3554",
+      "download_url": "https://assets.gebolab.com/books/epub/az002257.epub",
+      "origin_url": "https://gebolab.com/books/az002257/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "AZ002277_惜別_Gemini.epub",
       "title": "惜別",
       "creator": "太宰治",
@@ -1268,6 +1576,50 @@
       "content_merkle_sha256": "e5591ddcf2927c1aaea3c5ac27f3ca47920992329ee1211cfd30526c47558ff6",
       "download_url": "https://assets.gebolab.com/books/epub/az002282.epub",
       "origin_url": "https://gebolab.com/books/az002282/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "AZ002302_蒼蠅_Gemini.epub",
+      "title": "蒼蠅",
+      "creator": "橫光利一",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000168/card2302.html",
+      "description": "一隻大眼睛的蒼蠅，從昏暗馬廄的蜘蛛網掙脫後，靜靜旁觀一群在盛夏驛站裡焦急候車的旅人。",
+      "bytes": 945257,
+      "kb": 923.1,
+      "sha256": "0bbce27710f36f96813cda4712e7f2fd9da9580c49bfca4910cfb4ddd6c2be4b",
+      "content_merkle_sha256": "b311a60580cdbd098bb9094ee7e098f9867957792c8e1aca23fba63d5fb530a0",
+      "download_url": "https://assets.gebolab.com/books/epub/az002302.epub",
+      "origin_url": "https://gebolab.com/books/az002302/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "AZ002317_等待_Gemini.epub",
+      "title": "等待",
+      "creator": "太宰治",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000035/card2317.html",
+      "description": "在一座沒有說出名字的小車站裡，一名二十歲姑娘每天坐在冰冷的長椅上，等待著連自己也說不清是誰的對象。",
+      "bytes": 977178,
+      "kb": 954.3,
+      "sha256": "576c081d88bb101df746222acb36a1ddd132e81952f9af49020a1983d81a47ec",
+      "content_merkle_sha256": "586fb9fb1e2ff8b5c396e1bc082b25026358109b24efdc4b30eed4ee8ed7dc7f",
+      "download_url": "https://assets.gebolab.com/books/epub/az002317.epub",
+      "origin_url": "https://gebolab.com/books/az002317/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -1380,6 +1732,28 @@
       "has_cover": true
     },
     {
+      "file": "AZ004410_虔十公園林_Gemini.epub",
+      "title": "虔十公園林",
+      "creator": "宮澤賢治",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000081/card4410.html",
+      "description": "被村人當成傻瓜的虔十，只求買下七百棵杉樹苗，種在沒人看好的硬黏土原野上。",
+      "bytes": 946304,
+      "kb": 924.1,
+      "sha256": "40eca4d15024cf10f02f6430fa799b59d16d33571d44d0bf6905a18b358beeb7",
+      "content_merkle_sha256": "a3fa98630cec9be188a35b5c328d00d86fb29eece28dd6ccce83ceae6752c1db",
+      "download_url": "https://assets.gebolab.com/books/epub/az004410.epub",
+      "origin_url": "https://gebolab.com/books/az004410/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "AZ004680_夏之花_Gemini.epub",
       "title": "夏之花",
       "creator": "原民喜",
@@ -1396,6 +1770,28 @@
       "content_merkle_sha256": "bad38a8dabe54d9249688e3da05ed89b2184957905686c40bdd0f01a4b930642",
       "download_url": "https://assets.gebolab.com/books/epub/az004680.epub",
       "origin_url": "https://gebolab.com/books/az004680/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "AZ004723_糖球_Gemini.epub",
+      "title": "糖球",
+      "creator": "新美南吉",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000121/card4723.html",
+      "description": "一艘春日的渡船、一顆僅剩的糖球，與一名留著黑鬍子的武士，在短短幾百字之間撐開了屏息的張力。",
+      "bytes": 939007,
+      "kb": 917.0,
+      "sha256": "ea7275ba6b1d3502d51b312a82d8b1dfbfadedb5e58c0cf2071e8c509e650353",
+      "content_merkle_sha256": "eb7bd86515fcd8931ce010676c3520cc3c3843948b72f06d17348306b51e4912",
+      "download_url": "https://assets.gebolab.com/books/epub/az004723.epub",
+      "origin_url": "https://gebolab.com/books/az004723/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -1438,6 +1834,28 @@
       "content_merkle_sha256": "2bee63eb850a1c1782082e141bc6fcc1af1fb6deded99370ee679119db8bcb56",
       "download_url": "https://assets.gebolab.com/books/epub/az004803.epub",
       "origin_url": "https://gebolab.com/books/az004803/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "AZ042376_葉櫻與魔笛_Gemini.epub",
+      "title": "葉櫻與魔笛",
+      "creator": "太宰治",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000035/card42376.html",
+      "description": "一束繫著綠色緞帶的舊信，在葉櫻時節的暮色裡，照見姊妹倆無聲而深沉的孤獨與牽掛。",
+      "bytes": 756674,
+      "kb": 738.9,
+      "sha256": "5797aea923847925d551542fa43c20a62f65d061a7eb8fd21cabbe49e74f614f",
+      "content_merkle_sha256": "836b8abd715fa12b55f584778421cbdf10dae6f1c5bdad0046aefc64a3fbb79a",
+      "download_url": "https://assets.gebolab.com/books/epub/az042376.epub",
+      "origin_url": "https://gebolab.com/books/az042376/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -1552,6 +1970,28 @@
       "has_cover": true
     },
     {
+      "file": "AZ043016_台車_Gemini.epub",
+      "title": "台車",
+      "creator": "芥川龍之介",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000879/card43016.html",
+      "description": "對八歲的良平而言，村外輕便鐵路上滑下山坡、再由工人推回的台車，是他每天最想去看、甚至想親手推一把的風景。",
+      "bytes": 797747,
+      "kb": 779.0,
+      "sha256": "ba3999ecc12e0908556dc6b5d51950a0dfea710850b26943330fc6441c7f4d6f",
+      "content_merkle_sha256": "1708dcac247cf11172b59566618b9dcf9e897e06efee39dc1e185ddf56a5e2c5",
+      "download_url": "https://assets.gebolab.com/books/epub/az043016.epub",
+      "origin_url": "https://gebolab.com/books/az043016/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "AZ043289_五重塔_Gemini.epub",
       "title": "五重塔",
       "creator": "幸田露伴",
@@ -1611,6 +2051,28 @@
       "content_merkle_sha256": "c47db3783be9f3bcf2d055ec8c0af1c22c18a1773a0a74dc3fa4ee758da635a6",
       "download_url": "https://assets.gebolab.com/books/epub/az045761.epub",
       "origin_url": "https://gebolab.com/books/az045761/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "AZ046605_山梨_Gemini.epub",
+      "title": "山梨",
+      "creator": "宮澤賢治",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/000081/card46605.html",
+      "description": "透過兩張映照溪底的藍色幻燈片，看宮澤賢治如何用光影、泡泡與聲音，拼出一座澄澈而微涼的水下世界。",
+      "bytes": 992187,
+      "kb": 968.9,
+      "sha256": "0209a3087677678f5cd58cbed9d99dcec10a26fe8fad1b8e34f242c0702fe17e",
+      "content_merkle_sha256": "422ca0ee1c45ef7e77c54f8ea28d642995819f67c11d33d27776ba6d15de7cab",
+      "download_url": "https://assets.gebolab.com/books/epub/az046605.epub",
+      "origin_url": "https://gebolab.com/books/az046605/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -1802,6 +2264,28 @@
       "content_merkle_sha256": "10d0ed09fb5db42f7bb5a9c110e4e2371265997b18978ee8e2fe76a14648c1e5",
       "download_url": "https://assets.gebolab.com/books/epub/az057181.epub",
       "origin_url": "https://gebolab.com/books/az057181/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "AZ057192_白日夢_Gemini.epub",
+      "title": "白日夢",
+      "creator": "江戶川亂步",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.aozora.gr.jp/cards/001779/card57192.html",
+      "description": "大白天裡的一場街頭演說，為何在眾人的笑聲中慢慢凝結成寒意？",
+      "bytes": 928471,
+      "kb": 906.7,
+      "sha256": "6bcbad4d5996ada7fafc038e27c264d3e768d5840780cfb0160b318e498b2848",
+      "content_merkle_sha256": "75fede397da7d8f5c891e66a430971e1b09851439a3ca8885358141fa1212082",
+      "download_url": "https://assets.gebolab.com/books/epub/az057192.epub",
+      "origin_url": "https://gebolab.com/books/az057192/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -2151,6 +2635,28 @@
       "has_cover": true
     },
     {
+      "file": "DTA-buechner-danton-1835_丹東之死_Gemini.epub",
+      "title": "丹東之死",
+      "creator": "格奧爾格・畢希納",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.deutschestextarchiv.de/buechner_danton_1835",
+      "description": "當革命變成一台停不下來的機器，連親手啟動它的人也只能在熔爐邊燙傷手指。",
+      "bytes": 821088,
+      "kb": 801.8,
+      "sha256": "70f90e6611ee7b26ca13d890fdb82f55faab16b0b6e7b5e7394a3bfe09af38dd",
+      "content_merkle_sha256": "ce238d80b910534b74a4e0b100c57454faab8016df44f40c81dedcb2cf26369f",
+      "download_url": "https://assets.gebolab.com/books/epub/dta-buechner-danton-1835.epub",
+      "origin_url": "https://gebolab.com/books/dta-buechner-danton-1835/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "DTA-droste-judenbuche-1910_猶太人的山毛櫸.epub",
       "title": "猶太人的山毛櫸",
       "creator": "安妮特・德羅斯特－許爾斯霍夫",
@@ -2217,6 +2723,28 @@
       "has_cover": true
     },
     {
+      "file": "DTA-grillparzer-spielmann-1910_貧窮的樂師_Gemini.epub",
+      "title": "貧窮的樂師",
+      "creator": "法蘭茲・格里帕策",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.deutschestextarchiv.de/grillparzer_spielmann_1910",
+      "description": "一條畫在閣樓地板中央的粉筆線，隔開了屋裡的雜亂與整潔，也映照出一位老人如何在喧囂人世裡守住自己的秩序。",
+      "bytes": 1009552,
+      "kb": 985.9,
+      "sha256": "411b7becfa85aba17753e58cdfc5bc93423c570780faae2526215a92551cfa9e",
+      "content_merkle_sha256": "bc91b048d4e42ad571c11ebede4ed3f32b49a1530901323bd669a53af38079eb",
+      "download_url": "https://assets.gebolab.com/books/epub/dta-grillparzer-spielmann-1910.epub",
+      "origin_url": "https://gebolab.com/books/dta-grillparzer-spielmann-1910/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "DTA-hoffmann-scuderi-1910_斯居戴里小姐.epub",
       "title": "斯居戴里小姐",
       "creator": "E・T・A・霍夫曼",
@@ -2261,6 +2789,94 @@
       "has_cover": true
     },
     {
+      "file": "DTA-kafka-urteil-1913_判決_Gemini.epub",
+      "title": "判決",
+      "creator": "法蘭茲・卡夫卡",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.deutschestextarchiv.de/kafka_urteil_1913",
+      "description": "一封原本只為報喜而寫的信，卻讓一個陽光燦爛的星期天上午步步走進無法回頭的陰影。",
+      "bytes": 942724,
+      "kb": 920.6,
+      "sha256": "20476d8a7b882f1f34d76f842e551a62a601fd2d8ed0b95519c4dd1376edac8c",
+      "content_merkle_sha256": "12ce3ffd1e8c0270dfa7b62f14a921eb14b91d6a3345998a14bb1e8026fa069a",
+      "download_url": "https://assets.gebolab.com/books/epub/dta-kafka-urteil-1913.epub",
+      "origin_url": "https://gebolab.com/books/dta-kafka-urteil-1913/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "DTA-kafka-verwandlung-1915_變形記.epub",
+      "title": "變形記",
+      "creator": "法蘭茲・卡夫卡",
+      "contributors": [
+        "AI 翻譯（Claude）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.deutschestextarchiv.de/kafka_verwandlung_1915",
+      "description": "卡夫卡從來沒有說出葛雷戈變成了哪一種蟲。",
+      "bytes": 953286,
+      "kb": 930.9,
+      "sha256": "c94d231fd67de0384259b769663fa75d28cb04a5e03d8d8dae35fdf2261b763e",
+      "content_merkle_sha256": "1d8cbe01d1b7b7b883a0a3d93b6def5e97aaedf3782c08255e4350be59acb627",
+      "download_url": "https://assets.gebolab.com/books/epub/dta-kafka-verwandlung-1915.epub",
+      "origin_url": "https://gebolab.com/books/dta-kafka-verwandlung-1915/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "DTA-keller-dorfe-1910_鄉村的羅密歐與茱麗葉_Gemini.epub",
+      "title": "鄉村的羅密歐與茱麗葉",
+      "creator": "戈特弗里德・凱勒",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.deutschestextarchiv.de/keller_dorfe_1910",
+      "description": "三條並排在九月坡地上的長條農田，中間那塊布滿石頭與雜草的荒地，成了兩代人命運轉折的起點。",
+      "bytes": 1047393,
+      "kb": 1022.8,
+      "sha256": "82452f7222758a69bd55436b937820a53533a4287575bf28d5ef8b8f0a34ded2",
+      "content_merkle_sha256": "4e0501620f5ce1d680db5f75772e6762f1bb597ff56750d2576a08f9b13bb101",
+      "download_url": "https://assets.gebolab.com/books/epub/dta-keller-dorfe-1910.epub",
+      "origin_url": "https://gebolab.com/books/dta-keller-dorfe-1910/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "DTA-kleist-krug-1811_破甕記_Gemini.epub",
+      "title": "破甕記",
+      "creator": "海因里希・克萊斯特",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.deutschestextarchiv.de/kleist_krug_1811",
+      "description": "一只打破的甕，讓審判席上的人比被告更想逃跑。",
+      "bytes": 1016182,
+      "kb": 992.4,
+      "sha256": "c9de2470efe4b2be57e5ea7c9bb6c235605c2a8601412ba246a165c4b8c856cc",
+      "content_merkle_sha256": "3cb539d2690622d87a6ed403872c0e1ca559437836c484192dd0be0091ad4b43",
+      "download_url": "https://assets.gebolab.com/books/epub/dta-kleist-krug-1811.epub",
+      "origin_url": "https://gebolab.com/books/dta-kleist-krug-1811/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "DTA-kleist-verlobung-1910_聖多明各的訂婚_Gemini.epub",
       "title": "聖多明各的訂婚",
       "creator": "海因里希・克萊斯特",
@@ -2277,6 +2893,72 @@
       "content_merkle_sha256": "ab09593dc7f26613d2caa9b3a49db9ac31e4bb8b0f2e17e94b57dfc4c16237d8",
       "download_url": "https://assets.gebolab.com/books/epub/dta-kleist-verlobung-1910.epub",
       "origin_url": "https://gebolab.com/books/dta-kleist-verlobung-1910/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "DTA-lessing-nathan-1779_智者納坦_Gemini.epub",
+      "title": "智者納坦",
+      "creator": "戈特霍爾德・艾夫萊姆・萊辛",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.deutschestextarchiv.de/lessing_nathan_1779",
+      "description": "如果三枚外觀一模一樣的戒指都聲稱自己是真品，真偽該靠血統、歷史，還是戴戒指的人活出的樣子來證明？",
+      "bytes": 1086137,
+      "kb": 1060.7,
+      "sha256": "5686cbd5c5c8bc1f499a9269b7bb6459bcb67528ea2a051094b94ee8e9eb6839",
+      "content_merkle_sha256": "cf67d420d0eb85020b12a6ab7d01e642bfab2a46e9177e8e9f9602c7c8d35b6f",
+      "download_url": "https://assets.gebolab.com/books/epub/dta-lessing-nathan-1779.epub",
+      "origin_url": "https://gebolab.com/books/dta-lessing-nathan-1779/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "DTA-schiller-tell-1804_威廉・泰爾_Gemini.epub",
+      "title": "威廉・泰爾",
+      "creator": "弗里德里希・席勒",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.deutschestextarchiv.de/schiller_tell_1804",
+      "description": "暴風雨壓境時，四森林州湖畔的船夫拒絕解纜，只有一名寡言的山中獵人跳進小舟。",
+      "bytes": 858352,
+      "kb": 838.2,
+      "sha256": "35e878382f718e50989dbe4e35279fa8cb6bd344158311bad412ed4833b72bdb",
+      "content_merkle_sha256": "8e1d7a5f85b3d53edb9c48a3de7ebf545387e4e1a6ace5656834f4318c4b084c",
+      "download_url": "https://assets.gebolab.com/books/epub/dta-schiller-tell-1804.epub",
+      "origin_url": "https://gebolab.com/books/dta-schiller-tell-1804/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "DTA-schnitzler-else-1924_愛爾莎小姐_Gemini.epub",
+      "title": "愛爾莎小姐",
+      "creator": "亞瑟・史尼茲勒",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.deutschestextarchiv.de/schnitzler_else_1924",
+      "description": "一封母親寄來的限時專送信，讓十九歲少女的山區假期在一瞬間變了調。",
+      "bytes": 996155,
+      "kb": 972.8,
+      "sha256": "1fb9d7c4f671c0ece34520770e74f8ce0937f706d1f057e71c141d0442e4f52f",
+      "content_merkle_sha256": "1fbdd7e40dbe7bc4cc8fdb829295453d4f83a3b67a79353122994dd54c468c3e",
+      "download_url": "https://assets.gebolab.com/books/epub/dta-schnitzler-else-1924.epub",
+      "origin_url": "https://gebolab.com/books/dta-schnitzler-else-1924/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -2305,6 +2987,28 @@
       "has_cover": true
     },
     {
+      "file": "DTA-weber-politik-1919_以政治為業_Gemini.epub",
+      "title": "以政治為業",
+      "creator": "馬克斯・韋伯",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.deutschestextarchiv.de/weber_politik_1919",
+      "description": "政治不是憑滿腔熱血就能勝任的志業，而是「有力而緩慢地鑽透硬木板」。",
+      "bytes": 970228,
+      "kb": 947.5,
+      "sha256": "631f8d71bf5e827dafc25062fec1498a0cdf434c5b5456a0c0218f05f682dfc6",
+      "content_merkle_sha256": "a076848125c83b8adcd8f577f03e101f22068fa0d27e26f68d3816a2a78ce839",
+      "download_url": "https://assets.gebolab.com/books/epub/dta-weber-politik-1919.epub",
+      "origin_url": "https://gebolab.com/books/dta-weber-politik-1919/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "DTA-weber-wissenschaft-1919_以學術為業_Gemini.epub",
       "title": "以學術為業",
       "creator": "馬克斯・韋伯",
@@ -2321,6 +3025,28 @@
       "content_merkle_sha256": "6f21e8c1664f4f5d6101e7a657a9cb610e7e998e4dc7c10647e798d12945cc19",
       "download_url": "https://assets.gebolab.com/books/epub/dta-weber-wissenschaft-1919.epub",
       "origin_url": "https://gebolab.com/books/dta-weber-wissenschaft-1919/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "DTA-wedekind-erwachen-1891_春之覺醒_Gemini.epub",
+      "title": "春之覺醒",
+      "creator": "法蘭克・韋德金",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.deutschestextarchiv.de/wedekind_erwachen_1891",
+      "description": "一件做長的十四歲洋裝，揭開一整代少年被大人關在門外的疑問。",
+      "bytes": 833080,
+      "kb": 813.6,
+      "sha256": "9b60f17e6502dbc959b34748f73c15c04def5683a015e2be69be248bca07fcd2",
+      "content_merkle_sha256": "48b04b8c07d02f560bf8450cf4c3af941c32e07c26a6bf7cf311d8fd5456f32c",
+      "download_url": "https://assets.gebolab.com/books/epub/dta-wedekind-erwachen-1891.epub",
+      "origin_url": "https://gebolab.com/books/dta-wedekind-erwachen-1891/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -2453,6 +3179,28 @@
       "content_merkle_sha256": "eb8f18194e54a283558c07acddbc64af33d910a3072f59b1e5976941712a8a33",
       "download_url": "https://assets.gebolab.com/books/epub/fp20140726.epub",
       "origin_url": "https://gebolab.com/books/fp20140726/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "FP20141060_從蘇聯歸來_Gemini.epub",
+      "title": "從蘇聯歸來",
+      "creator": "安德烈・紀德",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.fadedpage.com/showbook.php?pid=20141060",
+      "description": "一封停在哥里郵局櫃檯前、差點寄不出去的簡短電報，成了他凝視理想國裂痕的縮影。",
+      "bytes": 926338,
+      "kb": 904.6,
+      "sha256": "4c0139858a8eff78d4bbb55f775c3fadee85a586220dab5784d1e63a56749bbe",
+      "content_merkle_sha256": "d9b46070aee25af18eacb8e69844936bd3606240fbd19aa749e8968ff6bfadf9",
+      "download_url": "https://assets.gebolab.com/books/epub/fp20141060.epub",
+      "origin_url": "https://gebolab.com/books/fp20141060/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -2678,6 +3426,28 @@
       "has_cover": true
     },
     {
+      "file": "FP20170312_戰地春夢.epub",
+      "title": "戰地春夢",
+      "creator": "海明威",
+      "contributors": [
+        "AI 翻譯（Claude）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.fadedpage.com/showbook.php?pid=20170312",
+      "description": "這本書裡有幾個字，當年印出來是一道橫線。",
+      "bytes": 1180184,
+      "kb": 1152.5,
+      "sha256": "50eb9ea1a9ff561ad7c8019e46a22a4fa6ffecec54cc612aa91cc760bd714b10",
+      "content_merkle_sha256": "8e596f6626bf594b8144ad41d7d4e8e5e74ac36af72e9f9a0beb7998fde35080",
+      "download_url": "https://assets.gebolab.com/books/epub/fp20170312.epub",
+      "origin_url": "https://gebolab.com/books/fp20170312/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "FP20170484_萬世師表.epub",
       "title": "萬世師表",
       "creator": "詹姆斯・希爾頓",
@@ -2694,6 +3464,28 @@
       "content_merkle_sha256": "0fc484cdb6d975feb8a2a2c1629a26e28dd55a4c5c953dff4288efaf108b50a1",
       "download_url": "https://assets.gebolab.com/books/epub/fp20170484.epub",
       "origin_url": "https://gebolab.com/books/fp20170484/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "FP20170624_至愛_Gemini.epub",
+      "title": "至愛",
+      "creator": "伊夫林・沃",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.fadedpage.com/showbook.php?pid=20170624",
+      "description": "把死亡打理得比活著更體面，是一門多麼光鮮亮麗的生意？",
+      "bytes": 1048776,
+      "kb": 1024.2,
+      "sha256": "90e3ceec4fb9bd893df91aa25c4dab97e874c0d751d0a25f9d8f17d12a109ac4",
+      "content_merkle_sha256": "a96ee793dff1a96a5a1ed97354158e3c53bcdd76070024abeb4a80d3e52a66da",
+      "download_url": "https://assets.gebolab.com/books/epub/fp20170624.epub",
+      "origin_url": "https://gebolab.com/books/fp20170624/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -2809,6 +3601,28 @@
       "has_cover": true
     },
     {
+      "file": "FP20180151_幕間_Gemini.epub",
+      "title": "幕間",
+      "creator": "維吉尼亞・吳爾芙",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.fadedpage.com/showbook.php?pid=20180151",
+      "description": "一齣在鄉間草坪上演的歷史劇，把一整個夏天的不安都夾進了幕與幕之間的空隙裡。",
+      "bytes": 1050783,
+      "kb": 1026.2,
+      "sha256": "157202d011db9b6a5bfdbeaf347360be8e20c7a89376729d22cedd41d539ab93",
+      "content_merkle_sha256": "f7fde596afd974cf3605c09737f97023ff006553deeb1b19b007683b17e226ac",
+      "download_url": "https://assets.gebolab.com/books/epub/fp20180151.epub",
+      "origin_url": "https://gebolab.com/books/fp20180151/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "FP20190356_燈塔行_Gemini.epub",
       "title": "燈塔行",
       "creator": "維吉尼亞・吳爾芙",
@@ -2846,6 +3660,28 @@
       "content_merkle_sha256": "d797ae60b731750d14397faf4bf0f1a3efc3e721a6c213f30e66cfee24edc501",
       "download_url": "https://assets.gebolab.com/books/epub/fp20190436.epub",
       "origin_url": "https://gebolab.com/books/fp20190436/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "FP20190562_正義之士_Gemini.epub",
+      "title": "正義之士",
+      "creator": "阿爾貝・卡繆",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.fadedpage.com/showbook.php?pid=20190562",
+      "description": "如果為了推翻暴政而舉起炸彈，行刺者還能替自己劃下一條不能逾越的界線嗎？",
+      "bytes": 988948,
+      "kb": 965.8,
+      "sha256": "42a3c55649d73bb8ad1ca608985317ea998a02073c5b5585c3dd7b983d23e2d6",
+      "content_merkle_sha256": "6f13cf217e624665d9072a7951d14a7e8e632f2a3fa66293f363112920046614",
+      "download_url": "https://assets.gebolab.com/books/epub/fp20190562.epub",
+      "origin_url": "https://gebolab.com/books/fp20190562/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -2934,6 +3770,28 @@
       "content_merkle_sha256": "573ea35ba4cb0e7c6388bd126880463f57e82cc722047d8a80bdf8a80b17a3d8",
       "download_url": "https://assets.gebolab.com/books/epub/fp20200240.epub",
       "origin_url": "https://gebolab.com/books/fp20200240/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "FP20201044_小紅馬_Gemini.epub",
+      "title": "小紅馬",
+      "creator": "約翰・史坦貝克",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.fadedpage.com/showbook.php?pid=20201044",
+      "description": "成長往往不是學會如何永遠留住珍愛之物，而是學著在大人也無能為力的世界裡睜開眼睛。",
+      "bytes": 990126,
+      "kb": 966.9,
+      "sha256": "0d1f4ee2649a47bd76443d6fab52401c225e0f7c3ee768d39fba55ccc40ec328",
+      "content_merkle_sha256": "af8fdbd9197244b51312af0b612b44328ecf8f32fa57f6ffc7e106264b53e780",
+      "download_url": "https://assets.gebolab.com/books/epub/fp20201044.epub",
+      "origin_url": "https://gebolab.com/books/fp20201044/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -3071,6 +3929,28 @@
       "has_cover": true
     },
     {
+      "file": "FR-Bergson-LeRire_笑_Gemini.epub",
+      "title": "笑",
+      "creator": "亨利・柏格森",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://fr.wikisource.org/wiki/Le_Rire._Essai_sur_la_signification_du_comique",
+      "description": "當活生生的人表現得像一具發條機器，旁觀者的笑聲就會響起。",
+      "bytes": 1041040,
+      "kb": 1016.6,
+      "sha256": "7979737fc46a9a88c833f36808b5a722ebf4e1834bb9a318aa3d00cce4b99ac9",
+      "content_merkle_sha256": "83fddac4a76f493fc778f711513992de2abc31eb876a12652f16a2f74c23e94c",
+      "download_url": "https://assets.gebolab.com/books/epub/fr-bergson-lerire.epub",
+      "origin_url": "https://gebolab.com/books/fr-bergson-lerire/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "FR-Descartes-Meditations_第一哲學沉思集_Gemini.epub",
       "title": "第一哲學沉思集",
       "creator": "勒內・笛卡兒",
@@ -3087,6 +3967,94 @@
       "content_merkle_sha256": "2eba0fc1e3d602262f1ae23bd77bc051ae1e7cc1f41d908d5e42097374d96e59",
       "download_url": "https://assets.gebolab.com/books/epub/fr-descartes-meditations.epub",
       "origin_url": "https://gebolab.com/books/fr-descartes-meditations/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "FR-Diderot-Paradoxe_演員悖論_Gemini.epub",
+      "title": "演員悖論",
+      "creator": "德尼・狄德羅",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://fr.wikisource.org/wiki/Paradoxe_sur_le_com%C3%A9dien",
+      "description": "舞台上最令人動容的眼淚，往往流自一顆毫不動容的冷靜頭腦。",
+      "bytes": 989107,
+      "kb": 965.9,
+      "sha256": "852d2efd010c09576c724eb6d2174940eeb4e8823104573a2a4124f9c3a66999",
+      "content_merkle_sha256": "20e87a1f64263cecbeda53d83f55d158f4f9daf364ab74c04cc8fd7eed9f8e5c",
+      "download_url": "https://assets.gebolab.com/books/epub/fr-diderot-paradoxe.epub",
+      "origin_url": "https://gebolab.com/books/fr-diderot-paradoxe/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "FR-Diderot-ReveAlembert_達朗貝爾之夢_Gemini.epub",
+      "title": "達朗貝爾之夢",
+      "creator": "德尼・狄德羅",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://fr.wikisource.org/wiki/Entretien_entre_d%E2%80%99Alembert_et_Diderot/Le_R%C3%AAve_de_d%E2%80%99Alembert",
+      "description": "當一場發燒裡的夢話，比清醒時的推論更逼近生命的真相。",
+      "bytes": 896317,
+      "kb": 875.3,
+      "sha256": "8a0cdbf188ce4f8278eda8ace2a104757327654c1c8ff8da64d142e01a75540f",
+      "content_merkle_sha256": "afc7d60a3cdb27539c6139f59e214d8975795354aaee7bfccac2b72da2b4e99a",
+      "download_url": "https://assets.gebolab.com/books/epub/fr-diderot-revealembert.epub",
+      "origin_url": "https://gebolab.com/books/fr-diderot-revealembert/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "FR-Jarry-Surmale_超男性_Gemini.epub",
+      "title": "超男性",
+      "creator": "阿爾弗雷德・雅里",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://fr.wikisource.org/wiki/Le_Surm%C3%A2le",
+      "description": "當「人類的力量是沒有極限的」這句悖論被搬上實驗桌，愛情與速度便成了同一套機械定律的試金石。",
+      "bytes": 1084855,
+      "kb": 1059.4,
+      "sha256": "8a9c07e4f6564aca1f97de2eed390c8ba5ffb8662f4debabf7bea77a593e289b",
+      "content_merkle_sha256": "6025f792d510fde541839490b1b583dd354725c00b0fe0cbab2e8a6869d56031",
+      "download_url": "https://assets.gebolab.com/books/epub/fr-jarry-surmale.epub",
+      "origin_url": "https://gebolab.com/books/fr-jarry-surmale/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "FR-Nerval-Aurelia_奧蕾莉亞_Gemini.epub",
+      "title": "奧蕾莉亞",
+      "creator": "熱拉爾・德・奈瓦爾",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://fr.wikisource.org/wiki/Aurélia/Texte_entier",
+      "description": "有人把夢當作夜裡的幻影，熱拉爾・德・奈瓦爾卻拿它當作另一條必須清醒記錄的生命。",
+      "bytes": 868754,
+      "kb": 848.4,
+      "sha256": "ed6f6d428c4b29487462283620acbcaecfc0eaa4f0bb5170df4244464630a33e",
+      "content_merkle_sha256": "9097d06bedc232258aa08b752e4ae91aba081d3e2e3ff26b07231bf1e7793292",
+      "download_url": "https://assets.gebolab.com/books/epub/fr-nerval-aurelia.epub",
+      "origin_url": "https://gebolab.com/books/fr-nerval-aurelia/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -3137,6 +4105,72 @@
       "has_cover": true
     },
     {
+      "file": "FR-Tarde-HistoireFuture_未來史斷片_Gemini.epub",
+      "title": "未來史斷片",
+      "creator": "加布里埃爾・塔德",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "http://classiques.uqac.ca/classiques/tarde_gabriel/tarde_gabriel.html",
+      "description": "當太陽日漸衰弱、萬物歸於冰封，失去自然的人類會在自己身上看見什麼？",
+      "bytes": 1011864,
+      "kb": 988.1,
+      "sha256": "35d098ed44eb8d1ea9920515eca5021202befffad8e5e12079d874da24f59fb2",
+      "content_merkle_sha256": "910d9f548e7e9a8a0311b17bdc325895110f20618ffaaab70b08c82d9231ee88",
+      "download_url": "https://assets.gebolab.com/books/epub/fr-tarde-histoirefuture.epub",
+      "origin_url": "https://gebolab.com/books/fr-tarde-histoirefuture/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "FR-Tarde-Monadologie_單子論與社會學_Gemini.epub",
+      "title": "單子論與社會學",
+      "creator": "加布里埃爾・塔爾德",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "http://classiques.uqac.ca/classiques/tarde_gabriel/monadologie/monadologie.html",
+      "description": "把原子、細胞與星系都看作社會，世界會呈現出什麼模樣？",
+      "bytes": 831111,
+      "kb": 811.6,
+      "sha256": "d09d2496bfd229756126618cb4a4d639ce1cc1184d1c8d966f2c57e0374a0113",
+      "content_merkle_sha256": "44b477bd99773c38f54fc3b20747a34e77a49135f13c170c10bb996d029b4a24",
+      "download_url": "https://assets.gebolab.com/books/epub/fr-tarde-monadologie.epub",
+      "origin_url": "https://gebolab.com/books/fr-tarde-monadologie/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "FR-Villiers-Axel_阿克塞爾_Gemini.epub",
+      "title": "阿克塞爾",
+      "creator": "奧古斯特・維利耶・德・利勒亞當",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://fr.wikisource.org/wiki/Ax%C3%ABl",
+      "description": "當整個世界都要求你向它低頭，人還能把目光留在多遠的地方？",
+      "bytes": 1109974,
+      "kb": 1084.0,
+      "sha256": "04c75548abebefe5e05b8cf3b2c99da5cf6df34623f916208ce99761cbc87d78",
+      "content_merkle_sha256": "d659d493dbd662438a3afdc630cce8bbc8103f022bfde0cd9c396ed97de7a065",
+      "download_url": "https://assets.gebolab.com/books/epub/fr-villiers-axel.epub",
+      "origin_url": "https://gebolab.com/books/fr-villiers-axel/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "GA0200461h_莎菲拉與女奴_Gemini.epub",
       "title": "莎菲拉與女奴",
       "creator": "薇拉・凱瑟",
@@ -3153,6 +4187,182 @@
       "content_merkle_sha256": "a709529419c0df81c86328969b278b5815842de303bd48d9a4b15d8642e3ddf4",
       "download_url": "https://assets.gebolab.com/books/epub/ga0200461h.epub",
       "origin_url": "https://gebolab.com/books/ga0200461h/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "GA0201131h_默默無聞的命運_Gemini.epub",
+      "title": "默默無聞的命運",
+      "creator": "薇拉・凱瑟",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://gutenberg.net.au/ebooks02/0201131h.html",
+      "description": "在大草原與小鎮的日常裡，真正留住人心的往往不是轟烈大事，而是幾個平凡身影留下的微光與餘溫。",
+      "bytes": 975869,
+      "kb": 953.0,
+      "sha256": "e1eecb892e6844e6e7b98d6c2da88c335a414a5a242fe38ea5f4ddbab32a2a34",
+      "content_merkle_sha256": "9d2e54cc9c2d54c21922c204749560a7893d292e46b84f8cc4ab14709d22c0c1",
+      "download_url": "https://assets.gebolab.com/books/epub/ga0201131h.epub",
+      "origin_url": "https://gebolab.com/books/ga0201131h/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "GA0300161h_艾蜜莉的追尋_Gemini.epub",
+      "title": "艾蜜莉的追尋",
+      "creator": "露西・莫德・蒙哥馬利",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://gutenberg.net.au/ebooks03/0300161h.html",
+      "description": "成長從來不是一次到位，而是在一道彩虹散去之後，仍願抬頭再追下一道。",
+      "bytes": 1162359,
+      "kb": 1135.1,
+      "sha256": "31d2e7ecb8db9d3553dc4e3455c23d337e89eeabf886a87a596298082773b483",
+      "content_merkle_sha256": "e2b9a4f78c35cb7552054543852b317eeb5e665bcedde652e0f14c738b29ec78",
+      "download_url": "https://assets.gebolab.com/books/epub/ga0300161h.epub",
+      "origin_url": "https://gebolab.com/books/ga0300161h/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "GA0301101h_處女與吉普賽人_Gemini.epub",
+      "title": "處女與吉普賽人",
+      "creator": "D・H・勞倫斯",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://gutenberg.net.au/ebooks03/0301101h.html",
+      "description": "在一座「徹底的穩定，在其中人可以安然地滅亡」的石造老宅裡，真正讓人窒息的從不是鐵窗與鎖鏈，而是以愛與忠誠為名的無形圍籬。",
+      "bytes": 921787,
+      "kb": 900.2,
+      "sha256": "2bff1e8485cedaba28905f2e5b212a9bd4733d04e7e0389b4b716b067c3c8a97",
+      "content_merkle_sha256": "09ba434183cc4112699f269e3349514907587dfbea943f73e2c8bc5e589273e5",
+      "download_url": "https://assets.gebolab.com/books/epub/ga0301101h.epub",
+      "origin_url": "https://gebolab.com/books/ga0301101h/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "GA0400821h_派特・霍比故事全集_Gemini.epub",
+      "title": "派特・霍比故事全集",
+      "creator": "F・史考特・費茲傑羅",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://gutenberg.net.au/ebooks04/0400821h.html",
+      "description": "在好萊塢的編劇大樓裡，一名過氣老手如何靠嘴皮子、老交情和一點走偏的小聰明，繼續留在片廠大門之內。",
+      "bytes": 1050624,
+      "kb": 1026.0,
+      "sha256": "eb59074dd128ea7ba7d0d9e04b5912b5f8b7033930d73380ee3101d857849626",
+      "content_merkle_sha256": "fe4502e1cd54c9b807fea16b55dc05332dea9268927fbe93c71ef442a43a2509",
+      "download_url": "https://assets.gebolab.com/books/epub/ga0400821h.epub",
+      "origin_url": "https://gebolab.com/books/ga0400821h/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "GA0500431h_畢夏普小姐_Gemini.epub",
+      "title": "畢夏普小姐",
+      "creator": "貝絲・史崔特・奧德里奇",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://gutenberg.net.au/ebooks05/0500431h.html",
+      "description": "在一片剛被雨水浸成泥濘的草原上，十六歲的艾拉・畢夏普走進老中央堂，也走進了半個世紀的講台歲月。",
+      "bytes": 1207653,
+      "kb": 1179.3,
+      "sha256": "8f4b46f4506f15b831083e13b906ec909c96a74f88124dfc497837869342da3e",
+      "content_merkle_sha256": "5e1afcac5b5eaa26eb29d4f10359f8e8842368566d72e7f046f36152de236408",
+      "download_url": "https://assets.gebolab.com/books/epub/ga0500431h.epub",
+      "origin_url": "https://gebolab.com/books/ga0500431h/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "GA0601111h_怪人約翰_Gemini.epub",
+      "title": "怪人約翰",
+      "creator": "奧拉夫・史泰普頓",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://gutenberg.net.au/ebooks06/0601111h.html",
+      "description": "當一個普通人試圖為更高等的生命立傳，這場仰望本身就是一面照向人類的鏡子。",
+      "bytes": 1051601,
+      "kb": 1027.0,
+      "sha256": "cdd170bfd0bfaa4034e7d2f50dd15d95bd4bfd1872dc6d592b2310c81e51b772",
+      "content_merkle_sha256": "89a52620bd09b8ed8e433b8115aa20afa9ab8ab310fdcc022cdaae2ae705fe11",
+      "download_url": "https://assets.gebolab.com/books/epub/ga0601111h.epub",
+      "origin_url": "https://gebolab.com/books/ga0601111h/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "GA0601971h_通往撒旦的七個腳印_Gemini.epub",
+      "title": "通往撒旦的七個腳印",
+      "creator": "亞伯拉罕・梅里特",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://gutenberg.net.au/ebooks06/0601971h.html",
+      "description": "當一個與你一模一樣的男人走進俱樂部，你踏上的究竟是紐約街頭，還是撒旦設下的七個腳印賭局？",
+      "bytes": 1104751,
+      "kb": 1078.9,
+      "sha256": "b8495aa89cf38206317af4d5700c6ad5db590ce810df5679ea56ed10108081d3",
+      "content_merkle_sha256": "f66dce25138caae1090df9c180e9d21f33c2e93bd408370e14514210b5906c6a",
+      "download_url": "https://assets.gebolab.com/books/epub/ga0601971h.epub",
+      "origin_url": "https://gebolab.com/books/ga0601971h/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "GA0607481h_燒吧，女巫，燒吧！_Gemini.epub",
+      "title": "燒吧，女巫，燒吧！",
+      "creator": "亞伯拉罕・梅里特",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://gutenberg.net.au/ebooks06/0607481h.html",
+      "description": "一雙睜大卻無法合上的藍眼睛，把現代醫學逼到了理性知識的邊界。",
+      "bytes": 1072868,
+      "kb": 1047.7,
+      "sha256": "5829bb7bba5f1b7effd7f51cd411af93ca07b399c781a841dc704f9596f278c3",
+      "content_merkle_sha256": "4ae9ae5e09203546666e4765be2ebf49d64b3d92da6b1426c56bb07f7c9e4aa3",
+      "download_url": "https://assets.gebolab.com/books/epub/ga0607481h.epub",
+      "origin_url": "https://gebolab.com/books/ga0607481h/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -3202,6 +4412,72 @@
       "has_cover": true
     },
     {
+      "file": "GA0700671h_萍小姐的主意_Gemini.epub",
+      "title": "萍小姐的主意",
+      "creator": "約瑟芬・鐵伊",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://gutenberg.net.au/ebooks07/0700671h.html",
+      "description": "把一群即將決定出路的年輕人關進鐘聲不斷的學院，最先崩裂的往往不是體力，而是人心。",
+      "bytes": 1190908,
+      "kb": 1163.0,
+      "sha256": "8fcaa9c21febc035f57289c18b1506fdef081ee38ae0dff26d4ab5f33e653149",
+      "content_merkle_sha256": "7d7a4959e6d02597f468fbf339a70aaee677f7a2825247a7e619c5829730818f",
+      "download_url": "https://assets.gebolab.com/books/epub/ga0700671h.epub",
+      "origin_url": "https://gebolab.com/books/ga0700671h/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "GA0800661h_鄉間女士日記_Gemini.epub",
+      "title": "鄉間女士日記",
+      "creator": "E・M・德拉菲爾德",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://gutenberg.net.au/ebooks08/0800661h.html",
+      "description": "把一盆種遲了的室內球莖、幾張催繳帳單與滿屋雞毛蒜皮寫成冷面喜劇，正是這本日記最迷人的本事。",
+      "bytes": 997616,
+      "kb": 974.2,
+      "sha256": "0689f3a47675bfc14fe19c87c7689b4bfc06a0bc4315161bdeee54537b9dff46",
+      "content_merkle_sha256": "2f71f9dd43821a273b125794e5cc477f46dfa9ecba688af4cd1be02834d4f5ea",
+      "download_url": "https://assets.gebolab.com/books/epub/ga0800661h.epub",
+      "origin_url": "https://gebolab.com/books/ga0800661h/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "GA0800691h_南回歸線下_Gemini.epub",
+      "title": "南回歸線下",
+      "creator": "海倫・辛普森",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://gutenberg.net.au/ebooks08/0800691h.html",
+      "description": "一八三一年的雪梨把囚犯、刑滿釋放犯與殖民地官員圈成層層同心圓，卻擋不住一封晚宴請柬掀開的舊日祕密。",
+      "bytes": 1229932,
+      "kb": 1201.1,
+      "sha256": "edb8a3a4bf3a46f84579d19b4a335bce84e653b9fb597a176590cfb1a5fef433",
+      "content_merkle_sha256": "9778ae80adc19572e14a1683a28ec867d86d78f143fa0b81b35ff0b254477c1d",
+      "download_url": "https://assets.gebolab.com/books/epub/ga0800691h.epub",
+      "origin_url": "https://gebolab.com/books/ga0800691h/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "GA0800901h_一先令蠟燭_Gemini.epub",
       "title": "一先令蠟燭",
       "creator": "約瑟芬・鐵伊",
@@ -3218,6 +4494,28 @@
       "content_merkle_sha256": "6f51a1a250bab380c715fe83419a01b31e4cce3e007d38851d23db02e697ad61",
       "download_url": "https://assets.gebolab.com/books/epub/ga0800901h.epub",
       "origin_url": "https://gebolab.com/books/ga0800901h/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "GA0900351h_歌唱的沙_Gemini.epub",
+      "title": "歌唱的沙",
+      "creator": "約瑟芬・鐵伊",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://gutenberg.net.au/ebooks09/0900351h.html",
+      "description": "一首寫在晚報空白處的未完短詩，把一名只想遠離封閉空間、回高地釣魚休養的警探，拉進一場跨越蘇格蘭群島與阿拉伯沙漠的追尋。",
+      "bytes": 1142375,
+      "kb": 1115.6,
+      "sha256": "cbff3e9f3aaa023b7c5527827b8a987956a107c987712fa9911c4551558c5db2",
+      "content_merkle_sha256": "973ec59ec8d8e980e38d36020446979e38b13bc6bf3fbc8975dd939106279a0a",
+      "download_url": "https://assets.gebolab.com/books/epub/ga0900351h.epub",
+      "origin_url": "https://gebolab.com/books/ga0900351h/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -3444,6 +4742,28 @@
       "has_cover": true
     },
     {
+      "file": "PG1000_神曲_Gemini.epub",
+      "title": "神曲",
+      "creator": "但丁・阿利吉耶里",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/1000",
+      "description": "從幽暗森林到群星之前，這是一場以百首長歌寫就的靈魂遠行。",
+      "bytes": 1415288,
+      "kb": 1382.1,
+      "sha256": "b1ec65ecf72807854856edc621440ed085be0ba2345a228541b0734e3f3051d6",
+      "content_merkle_sha256": "c857f3baf21c7e64c4e7b17ce982014c030ba53243a87b2fd3622c03d6d07be1",
+      "download_url": "https://assets.gebolab.com/books/epub/pg1000.epub",
+      "origin_url": "https://gebolab.com/books/pg1000/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "PG10002_邊境之屋_Gemini.epub",
       "title": "邊境之屋",
       "creator": "威廉・霍普・霍奇森",
@@ -3480,6 +4800,50 @@
       "content_merkle_sha256": "33518418aff139cc53db704812d446defaa7ee87a1265303139697cb07672fb7",
       "download_url": "https://assets.gebolab.com/books/epub/pg10007.epub",
       "origin_url": "https://gebolab.com/books/pg10007/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG102_傻瓜威爾遜的悲劇_Gemini.epub",
+      "title": "傻瓜威爾遜的悲劇",
+      "creator": "馬克・吐溫",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/102",
+      "description": "一條法律劃出白人與奴隸的界線，一雙搖籃卻把它輕輕翻轉過來。",
+      "bytes": 1143933,
+      "kb": 1117.1,
+      "sha256": "8577a6739a48aaaa0ed0f9af7a1ec7e19d306dcff1dff8da92cfb75da5c73b54",
+      "content_merkle_sha256": "e22a7031c0b4373d377ed856ed97c47c688cd2245353ccab884b6390e64d155a",
+      "download_url": "https://assets.gebolab.com/books/epub/pg102.epub",
+      "origin_url": "https://gebolab.com/books/pg102/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG10556_角落裡的老人_Gemini.epub",
+      "title": "角落裡的老人",
+      "creator": "奧希茲女男爵",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/10556",
+      "description": "一張平價茶館的大理石桌、一段反覆打結又解開的細繩，便足以拆解十二樁難倒警方的離奇懸案。",
+      "bytes": 1110712,
+      "kb": 1084.7,
+      "sha256": "a283838cf49d4860ed9f0ec9ba75998726a13a8eb03dcfafb86d9f2511c0faaa",
+      "content_merkle_sha256": "8efca19a7c093edeb9c928d416c399b8ea8ca881f67dc3696f8f3a87dfca1c4a",
+      "download_url": "https://assets.gebolab.com/books/epub/pg10556.epub",
+      "origin_url": "https://gebolab.com/books/pg10556/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -3767,6 +5131,28 @@
       "has_cover": true
     },
     {
+      "file": "PG11696_眾神的食物_Gemini.epub",
+      "title": "眾神的食物",
+      "creator": "H・G・威爾斯",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/11696",
+      "description": "一罐本想讓小雞長大的神祕食物，如何讓整個世界顯得太小？",
+      "bytes": 1046909,
+      "kb": 1022.4,
+      "sha256": "624b815d522e4350f912c69595590f780ab6087c94c1e89863f3b27112c2830a",
+      "content_merkle_sha256": "c23ebd417a77bce78fd6cd05849696aca23a1a58e397d597a93d27b3ba17b1d4",
+      "download_url": "https://assets.gebolab.com/books/epub/pg11696.epub",
+      "origin_url": "https://gebolab.com/books/pg11696/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "PG1188_白蟲巢穴_Gemini.epub",
       "title": "白蟲巢穴",
       "creator": "布蘭・史托克",
@@ -3962,6 +5348,28 @@
       "has_cover": true
     },
     {
+      "file": "PG1339_莎樂美_Gemini.epub",
+      "title": "莎樂美",
+      "creator": "奧斯卡・王爾德",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/1339",
+      "description": "在希律宮殿的月光露台上，每個人的目光都落在不該看的地方。",
+      "bytes": 939950,
+      "kb": 917.9,
+      "sha256": "4341807035eb09590ac81331ad1851ac78bf56efae255203eb4605b9fd045841",
+      "content_merkle_sha256": "2d733d452379c127bc96d3a0ef2e78fb1ed5180935e3e114f384f36fad24d0aa",
+      "download_url": "https://assets.gebolab.com/books/epub/pg1339.epub",
+      "origin_url": "https://gebolab.com/books/pg1339/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "PG13507_愛情、瘋狂與死亡的故事_Gemini.epub",
       "title": "愛情、瘋狂與死亡的故事",
       "creator": "歐拉西歐・吉洛卡",
@@ -4064,6 +5472,28 @@
       "content_merkle_sha256": "77cc5d08eec6d8f1b6380d3016c5c91957ab58ecea2ce9104fac5da80a6a4775",
       "download_url": "https://assets.gebolab.com/books/epub/pg14021.epub",
       "origin_url": "https://gebolab.com/books/pg14021/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG14257_魔術師_Gemini.epub",
+      "title": "魔術師",
+      "creator": "威廉・薩默塞特・毛姆",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/14257",
+      "description": "一場巴黎左岸餐廳裡的偶遇，讓冷靜務實的外科醫生與狂妄的神祕術士正面交鋒。",
+      "bytes": 963996,
+      "kb": 941.4,
+      "sha256": "5e10b67eab95f86c490b004d4651414826631f0ee20d9cb6146cd586bb0df4e6",
+      "content_merkle_sha256": "f9f785ddbc7414eca9f1f6485ff06a318e0d9cb4257b50400afcf81de3563e67",
+      "download_url": "https://assets.gebolab.com/books/epub/pg14257.epub",
+      "origin_url": "https://gebolab.com/books/pg14257/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -4221,6 +5651,28 @@
       "has_cover": true
     },
     {
+      "file": "PG1619_塞萊斯蒂娜_Gemini.epub",
+      "title": "塞萊斯蒂娜",
+      "creator": "費爾南多・德・羅哈斯",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/1619",
+      "description": "一隻飛進果園的獵鷹，讓一名貴族青年把慾望交給了整座城裡最精明的老媒婆。",
+      "bytes": 1005688,
+      "kb": 982.1,
+      "sha256": "27983fe3ea78078090bd555add08d2fd18abe295918b0fa115ed6ef9149ee488",
+      "content_merkle_sha256": "98313fc79e1b6262bdbd42bcda4488785ff3e7b6c3ef29a9c48050bffb0ecb7d",
+      "download_url": "https://assets.gebolab.com/books/epub/pg1619.epub",
+      "origin_url": "https://gebolab.com/books/pg1619/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "PG1640_莉莉絲 - 喬治·麥唐納.epub",
       "title": "莉莉絲",
       "creator": "喬治·麥唐納（George MacDonald）",
@@ -4258,6 +5710,28 @@
       "content_merkle_sha256": "8a1cda498fa1b304d63acc972c4dcdf1554a33c1ebc3d46124f8e84ff3108ddd",
       "download_url": "https://assets.gebolab.com/books/epub/pg16517.epub",
       "origin_url": "https://gebolab.com/books/pg16517/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG166_夏日_Gemini.epub",
+      "title": "夏日",
+      "creator": "伊迪絲・華頓",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/166",
+      "description": "一頂被六月微風吹進鴨池的草帽，在一個與世隔絕的山間村落裡，撬動了一場關於渴望與界線的夏日風暴。",
+      "bytes": 958731,
+      "kb": 936.3,
+      "sha256": "ed04faf9bd9caf7bdec1df438ff42bba5fbdb1bf26742b08651625cdd65da74e",
+      "content_merkle_sha256": "310fe7fc4bb859a5e9318d42aca38bbef3ef19302bb0716226cf3b93d6c71875",
+      "download_url": "https://assets.gebolab.com/books/epub/pg166.epub",
+      "origin_url": "https://gebolab.com/books/pg166/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -4480,6 +5954,28 @@
       "has_cover": true
     },
     {
+      "file": "PG1910_黑色鬱金香_Gemini.epub",
+      "title": "黑色鬱金香",
+      "creator": "大仲馬",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/1910",
+      "description": "一六七二年的荷蘭政局風雨如晦，卻有人在鐵窗與陰謀之間，只盼著三顆鬱金香子球開出純黑的花瓣。",
+      "bytes": 1084235,
+      "kb": 1058.8,
+      "sha256": "5811f50d6332156fb33787944e19e7bbdee7e049d730e8b561b866669550ebd8",
+      "content_merkle_sha256": "abdd8567d7b5d643c7c3ea586b1b87cffa87ac41739ed431c4361c27b090412f",
+      "download_url": "https://assets.gebolab.com/books/epub/pg1910.epub",
+      "origin_url": "https://gebolab.com/books/pg1910/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "PG19231_木乃伊與妮托克莉絲小姐.epub",
       "title": "木乃伊與妮托克莉絲小姐",
       "creator": "喬治・格里菲斯",
@@ -4562,6 +6058,28 @@
       "content_merkle_sha256": "88568d70cc9a6135b4bd76b26a85e8a81936d85d232491c524ebc97a3e28062f",
       "download_url": "https://assets.gebolab.com/books/epub/pg1971.epub",
       "origin_url": "https://gebolab.com/books/pg1971/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG19898_黃金時代_Gemini.epub",
+      "title": "黃金時代",
+      "creator": "何塞・馬蒂",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/19898",
+      "description": "給孩子看的世界，從來不該靠哄騙，而要攤開整座世界的真話。",
+      "bytes": 989149,
+      "kb": 966.0,
+      "sha256": "c5ee372256f28eaf2d6e0b2679f2238b63811a33cba38d302aa1e5db5cb8f966",
+      "content_merkle_sha256": "2786a345726845a6d6031a854622e35ae6da571a1775127ad0b6f45585ed86ba",
+      "download_url": "https://assets.gebolab.com/books/epub/pg19898.epub",
+      "origin_url": "https://gebolab.com/books/pg19898/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -4850,6 +6368,28 @@
       "has_cover": true
     },
     {
+      "file": "PG21989_鄉村醫生_Gemini.epub",
+      "title": "鄉村醫生",
+      "creator": "法蘭茲・卡夫卡",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/21989",
+      "description": "門明明敞開著，馬車明明套好了，人卻始終走不出那一步。",
+      "bytes": 838804,
+      "kb": 819.1,
+      "sha256": "e51a1f9b99d18406937e1ce71c19db400dd6701090d10c97c8a0cfb8961325ff",
+      "content_merkle_sha256": "059b676a6ae37341827ed61ef4718e95fc7b8e3dc5bd88ff211a731f874f2a2d",
+      "download_url": "https://assets.gebolab.com/books/epub/pg21989.epub",
+      "origin_url": "https://gebolab.com/books/pg21989/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "PG2199_伊利亞德.epub",
       "title": "伊利亞德",
       "creator": "荷馬",
@@ -4975,6 +6515,28 @@
       "content_merkle_sha256": "977cb5cba7841410e791b1f111e9b4227f42b1fc6ee431b21d8698366a3e5f48",
       "download_url": "https://assets.gebolab.com/books/epub/pg23313.epub",
       "origin_url": "https://gebolab.com/books/pg23313/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG2350_最後致意_Gemini.epub",
+      "title": "最後致意",
+      "creator": "亞瑟・柯南・道爾",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/2350",
+      "description": "在一場即將席捲歐洲的東風來臨前，已經退休養蜂的夏洛克・福爾摩斯，最後一次為英國政府踏上舞台。",
+      "bytes": 1087188,
+      "kb": 1061.7,
+      "sha256": "bd41b0a096e153ec0e1934240ffb9de7b6832e5aaa3e9305ec0f9c22c83a3d97",
+      "content_merkle_sha256": "d8a95ae6154bb8ee477f351bde382c64d9686ddd0f8334ed70cd8aa3e11e8b08",
+      "download_url": "https://assets.gebolab.com/books/epub/pg2350.epub",
+      "origin_url": "https://gebolab.com/books/pg2350/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -5459,6 +7021,28 @@
       "has_cover": true
     },
     {
+      "file": "PG29376_鐵路看守人蒂爾_Gemini.epub",
+      "title": "鐵路看守人蒂爾",
+      "creator": "格哈特・霍普特曼",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/29376",
+      "description": "兩條筆直切入生活的鐵軌，映照出兩個被孤獨與幻象緩緩吞噬的靈魂。",
+      "bytes": 964177,
+      "kb": 941.6,
+      "sha256": "683be173ea15a1dc76429ca6db4665942623b55861b5657f178618e78baa6f30",
+      "content_merkle_sha256": "af79dfb8b67252a9343fb5fab02f9c320ece2bec8544e22b9f93ff0ebbd085b8",
+      "download_url": "https://assets.gebolab.com/books/epub/pg29376.epub",
+      "origin_url": "https://gebolab.com/books/pg29376/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "PG2948_天使不敢涉足的地方_Gemini.epub",
       "title": "天使不敢涉足的地方",
       "creator": "E・M・佛斯特",
@@ -5741,6 +7325,28 @@
       "has_cover": true
     },
     {
+      "file": "PG33325_波因頓的珍藏_Gemini.epub",
+      "title": "波因頓的珍藏",
+      "creator": "亨利・詹姆斯",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/33325",
+      "description": "為了一屋子無可取代的藝術珍品，母子與兩位年輕女子在品味、體面與心意之間展開了一場無聲拉鋸。",
+      "bytes": 1178810,
+      "kb": 1151.2,
+      "sha256": "0aeba62374e2e6700db78f61c1cf6684b4c80e8bac12729ea7a51d0c12cf1155",
+      "content_merkle_sha256": "0c536aacab605b1109417fa64c57670a63ea5449c6b1bb5685edefcde6e15615",
+      "download_url": "https://assets.gebolab.com/books/epub/pg33325.epub",
+      "origin_url": "https://gebolab.com/books/pg33325/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "PG33913_奇妙的造訪.epub",
       "title": "奇妙的造訪",
       "creator": "H・G・威爾斯",
@@ -5801,6 +7407,28 @@
       "content_merkle_sha256": "5fe5c87499a9369b57c6e5a7fbb8ee997d694d506f032228921b230b7350fdf7",
       "download_url": "https://assets.gebolab.com/books/epub/pg35.epub",
       "origin_url": "https://gebolab.com/books/pg35/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG3536_魔法城堡_Gemini.epub",
+      "title": "魔法城堡",
+      "creator": "伊迪絲・內斯比特",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/3536",
+      "description": "當一場暑假裡的假扮遊戲撞上真正的魔法，最棘手的從來不是許願，而是收拾願望成真後的殘局。",
+      "bytes": 921789,
+      "kb": 900.2,
+      "sha256": "25ad5394b411770347037990d6ea9b69224b3d3b41d3973cfb06252f050f4aa2",
+      "content_merkle_sha256": "318287b2de795eff705de27db69ae7ad8a700ad86495164d143c26f85a5235b0",
+      "download_url": "https://assets.gebolab.com/books/epub/pg3536.epub",
+      "origin_url": "https://gebolab.com/books/pg3536/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -5886,6 +7514,28 @@
       "content_merkle_sha256": "120014d4153eaa9c14bf52ed76a5d18243d1117e490ec2f27bf61908b9d9e41a",
       "download_url": "https://assets.gebolab.com/books/epub/pg36.epub",
       "origin_url": "https://gebolab.com/books/pg36/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG3728_求知記_Gemini.epub",
+      "title": "求知記",
+      "creator": "亨利・韓德爾・理查森",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/3728",
+      "description": "十二歲那年，她帶著一箱母親熬夜縫製的衣服離家求學，才發現真正的功課不在課本裡。",
+      "bytes": 998156,
+      "kb": 974.8,
+      "sha256": "d76b79588ca8a0d9a458e77c88c16a42f168c2facd4d9a95a0ba98f35049dd4e",
+      "content_merkle_sha256": "c765213054192e4e95cfccb2be403e9333e1f567a0f21126c3cee75d343f6693",
+      "download_url": "https://assets.gebolab.com/books/epub/pg3728.epub",
+      "origin_url": "https://gebolab.com/books/pg3728/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -6045,6 +7695,28 @@
       "has_cover": true
     },
     {
+      "file": "PG434_旋轉樓梯_Gemini.epub",
+      "title": "旋轉樓梯",
+      "creator": "瑪麗・羅伯茲・萊茵哈特",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/434",
+      "description": "誰會想到，一名只想安靜避暑的中年單身女士，會在租來的二十二房鄉間大宅裡，發現自己體內藏著追獵罪犯的本能？",
+      "bytes": 1002116,
+      "kb": 978.6,
+      "sha256": "9bec4a5a13fb8b10d4799aeccad0ea77ff7a452319601e347b69d91b65a07bbe",
+      "content_merkle_sha256": "ce512a6e42931f032c84ae0b3dd6b736fd3944d0065be16e9c302220502a3fbd",
+      "download_url": "https://assets.gebolab.com/books/epub/pg434.epub",
+      "origin_url": "https://gebolab.com/books/pg434/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "PG44074_梅卡尼亞，超級國家 - 歐文・格雷戈里.epub",
       "title": "梅卡尼亞，超級國家",
       "creator": "歐文・格雷戈里",
@@ -6061,6 +7733,28 @@
       "content_merkle_sha256": "a714fe92b23c6d1ee34564311dad21e462414caa550598a564d0b88adad9eab5",
       "download_url": "https://assets.gebolab.com/books/epub/pg44074.epub",
       "origin_url": "https://gebolab.com/books/pg44074/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG44385_幸福與其他故事_Gemini.epub",
+      "title": "幸福與其他故事",
+      "creator": "凱瑟琳・曼斯菲爾德",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/44385",
+      "description": "在最尋常的茶會、搬家與街角散步裡，凱瑟琳・曼斯菲爾德讓人看見生活底下細微而銳利的震動。",
+      "bytes": 1159341,
+      "kb": 1132.2,
+      "sha256": "1c1808a8f1cd6a157fabab19f41239c70cd308283dae1c1eb326ac3aebdd8d8c",
+      "content_merkle_sha256": "2e0525ca2260181d3d63e0a2bbd9494bad3273762f0549197782518882a64db5",
+      "download_url": "https://assets.gebolab.com/books/epub/pg44385.epub",
+      "origin_url": "https://gebolab.com/books/pg44385/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -6154,6 +7848,28 @@
       "has_cover": true
     },
     {
+      "file": "PG4649_微型巨人_Gemini.epub",
+      "title": "微型巨人",
+      "creator": "伏爾泰",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/4649",
+      "description": "把人放回宇宙的尺度裡，許多自以為龐大的爭執，瞬間就小得需要顯微鏡才看得見。",
+      "bytes": 942040,
+      "kb": 920.0,
+      "sha256": "834f52d9ae2e6dc96b09ecbe2240c60e605d83b5b64d266b3bb81a49ccfda58a",
+      "content_merkle_sha256": "0e62fc5b47392eb3fcc9b07b8dcec7600bb0d1ba213ade4ed3517aabe9d83c93",
+      "download_url": "https://assets.gebolab.com/books/epub/pg4649.epub",
+      "origin_url": "https://gebolab.com/books/pg4649/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "PG4650_憨第德.epub",
       "title": "憨第德",
       "creator": "伏爾泰",
@@ -6191,6 +7907,28 @@
       "content_merkle_sha256": "ea209cf54d53d70ea3267bc945c9a911d5e6e64883243248b843a2df8834996d",
       "download_url": "https://assets.gebolab.com/books/epub/pg46547.epub",
       "origin_url": "https://gebolab.com/books/pg46547/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG46873_論永久和平_Gemini.epub",
+      "title": "論永久和平",
+      "creator": "伊曼努爾・康德",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/46873",
+      "description": "一塊畫著墓園的荷蘭旅店招牌，成了哲學家設計國際秩序的起點。",
+      "bytes": 974890,
+      "kb": 952.0,
+      "sha256": "29eebf6ee392c40a78ee6ffdb52183232718c98d4b0a2982eb783df069b69603",
+      "content_merkle_sha256": "c3700823a575e0dd5727ef0a7522306fdb8b796517ddbec5538c5dbad5a45fb7",
+      "download_url": "https://assets.gebolab.com/books/epub/pg46873.epub",
+      "origin_url": "https://gebolab.com/books/pg46873/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -6348,6 +8086,28 @@
       "has_cover": true
     },
     {
+      "file": "PG5130_唐璜_Gemini.epub",
+      "title": "唐璜",
+      "creator": "莫里哀",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/5130",
+      "description": "把一頂華服羽帽扣在放蕩與冷漠之上，笑聲還沒散去，舞台上已透出幾分寒意。",
+      "bytes": 976074,
+      "kb": 953.2,
+      "sha256": "0b0ae048cb3dadb9503eac03c27b391ddbffc691f0b2e4887408b9a4cfd53953",
+      "content_merkle_sha256": "b97fa1f70aad3d790dc58072f86ef940954ca83e154b9a9f0eda478eb327e825",
+      "download_url": "https://assets.gebolab.com/books/epub/pg5130.epub",
+      "origin_url": "https://gebolab.com/books/pg5130/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "PG5155_凱撒之柱.epub",
       "title": "凱撒之柱",
       "creator": "伊格內修斯・唐納利",
@@ -6452,6 +8212,72 @@
       "content_merkle_sha256": "9f8a5eab81f2486fde8807418b32f191cc2166e7b49ff9333ea7ac55643d07c6",
       "download_url": "https://assets.gebolab.com/books/epub/pg52894.epub",
       "origin_url": "https://gebolab.com/books/pg52894/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG5322_沃伊采克_Gemini.epub",
+      "title": "沃伊采克",
+      "creator": "格奧爾格・畢希納",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/5322",
+      "description": "當一個人的時間、身體與理智都被標上價碼，他還剩下什麼能稱作自己？",
+      "bytes": 948488,
+      "kb": 926.3,
+      "sha256": "236938b0d0f341520f1b530d11fabbae93843ef2ad0b2589f8194cc42e0f21ef",
+      "content_merkle_sha256": "0109bdf79a5ddd4eda606399205387bd2a6fcfae0190f0354c51196495957193",
+      "download_url": "https://assets.gebolab.com/books/epub/pg5322.epub",
+      "origin_url": "https://gebolab.com/books/pg5322/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG53552_貝克爾作品選_Gemini.epub",
+      "title": "貝克爾作品選",
+      "creator": "古斯塔沃・阿道夫・貝克爾",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/53552",
+      "description": "把腦海裡喧鬧不休的幽影放歸人世，是這部選集寫作的起點。",
+      "bytes": 1161579,
+      "kb": 1134.4,
+      "sha256": "2d24d37f6b2b6b30a34c5c2828dcc5c34e0b9eafa72cf1f385e42f5acc46080f",
+      "content_merkle_sha256": "4a185e082208a5db1c4d8cab684701599c8c77224027f193d9cda56a68e3135a",
+      "download_url": "https://assets.gebolab.com/books/epub/pg53552.epub",
+      "origin_url": "https://gebolab.com/books/pg53552/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG54_奧茲國奇幻之地_Gemini.epub",
+      "title": "奧茲國奇幻之地",
+      "creator": "李曼・法蘭克・鮑姆",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/54",
+      "description": "一罐貼著鉛筆標籤的舊胡椒罐，讓奧茲國從一場惡作劇踏上意想不到的旅程。",
+      "bytes": 1104447,
+      "kb": 1078.6,
+      "sha256": "0d12aaef2b93f6fb94fce2cbe6969ebf9ea5232da7141e7f59617c38905b8a61",
+      "content_merkle_sha256": "888acb4d719bf3a5deadcc716fb9a790befd5f09878f5988fe302510b0708928",
+      "download_url": "https://assets.gebolab.com/books/epub/pg54.epub",
+      "origin_url": "https://gebolab.com/books/pg54/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -6630,6 +8456,50 @@
       "has_cover": true
     },
     {
+      "file": "PG57955_幕間劇集_Gemini.epub",
+      "title": "幕間劇集",
+      "creator": "米格爾・德・塞萬提斯",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/57955",
+      "description": "十一齣原本插在長劇換幕空檔的短劇，把十七世紀西班牙街頭的嘴皮子與小聰明全都搬上了戲台。",
+      "bytes": 911644,
+      "kb": 890.3,
+      "sha256": "6c3f363c53161d3fe37338c6ccae756ac66a7d4a4948cabe030c209bede6012a",
+      "content_merkle_sha256": "4db0ab85c012cc04bd8c9c709d7799bf729805e7df38538389ad546eb427c2f8",
+      "download_url": "https://assets.gebolab.com/books/epub/pg57955.epub",
+      "origin_url": "https://gebolab.com/books/pg57955/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG58820_誰的屍體？_Gemini.epub",
+      "title": "誰的屍體？",
+      "creator": "桃樂絲・L・榭爾絲",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/58820",
+      "description": "一場從浴缸裡開始的荒謬命案，與一樁人去衣留的豪門失蹤案，在十一月濕冷濃霧的倫敦裡交會。",
+      "bytes": 1063556,
+      "kb": 1038.6,
+      "sha256": "5f3aee5352e582bf906cb8dbc9717c6986ce43bde55e9477f19abe09c2bc73a8",
+      "content_merkle_sha256": "8fcfb88155bed7b3b417d111c8d932fb5b03a4899721dcfc3184c7c8cd120842",
+      "download_url": "https://assets.gebolab.com/books/epub/pg58820.epub",
+      "origin_url": "https://gebolab.com/books/pg58820/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "PG59330_更遠的前瞻.epub",
       "title": "更遠的前瞻",
       "creator": "理查・米夏埃利斯",
@@ -6646,6 +8516,28 @@
       "content_merkle_sha256": "2f610123c4b2352cd5c23fe0b45df35f43d3720c13a3832c7dcacfab32207895",
       "download_url": "https://assets.gebolab.com/books/epub/pg59330.epub",
       "origin_url": "https://gebolab.com/books/pg59330/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG59631_烏鴉之家_Gemini.epub",
+      "title": "烏鴉之家",
+      "creator": "烏戈・瓦斯特",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/59631",
+      "description": "一只只看時間的懷錶，與兩隻替人看守羊群的烏鴉，映照出一八七七年聖菲革命夜色下的人心暗湧。",
+      "bytes": 1097854,
+      "kb": 1072.1,
+      "sha256": "983bb53c89f60e7c3f5d7a9b8917d093a7a0c8016f0844293190ad8e5ba7151a",
+      "content_merkle_sha256": "735827d89a77bbba9a79749ddb3a19c8d2e7f6e595762c9182a58d538c21a91a",
+      "download_url": "https://assets.gebolab.com/books/epub/pg59631.epub",
+      "origin_url": "https://gebolab.com/books/pg59631/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -6825,6 +8717,28 @@
       "has_cover": true
     },
     {
+      "file": "PG61168_褐衣男子_Gemini.epub",
+      "title": "褐衣男子",
+      "creator": "阿嘉莎・克莉絲蒂",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/61168",
+      "description": "一筆微薄遺產與一張沾滿樟腦丸氣味的紙片，把渴望逃離平庸的年輕女子推上了開往南非的客輪。",
+      "bytes": 1063923,
+      "kb": 1039.0,
+      "sha256": "4593c58565574ba7123c508cb13d16a5a41376dde954fa3ae17b6d6907153313",
+      "content_merkle_sha256": "43a6c371f7f3d793e16a3d5f5bead2784c04d8683e0ce5c5e5066e406cb95a6d",
+      "download_url": "https://assets.gebolab.com/books/epub/pg61168.epub",
+      "origin_url": "https://gebolab.com/books/pg61168/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "PG61963_我們.epub",
       "title": "我們",
       "creator": "薩米爾欽",
@@ -6885,6 +8799,28 @@
       "content_merkle_sha256": "87427abc948cd5a66a1aa2d0b11be7c79a4ff456f7531f178859947318b8967b",
       "download_url": "https://assets.gebolab.com/books/epub/pg62772.epub",
       "origin_url": "https://gebolab.com/books/pg62772/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG6318_吝嗇鬼_Gemini.epub",
+      "title": "吝嗇鬼",
+      "creator": "莫里哀",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/6318",
+      "description": "把一萬埃居埋在花園裡的人，連一句早安都捨不得白給。",
+      "bytes": 1002819,
+      "kb": 979.3,
+      "sha256": "3c1c1a1cdf4126e782291bc895667f7fcdf1e6b580e194c0a6d5a77b523a1dd2",
+      "content_merkle_sha256": "6ec7ae2c604609fa25602709dce2f30bc9df70257d98ba40a6dc4e4779b2a18f",
+      "download_url": "https://assets.gebolab.com/books/epub/pg6318.epub",
+      "origin_url": "https://gebolab.com/books/pg6318/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -7370,6 +9306,50 @@
       "has_cover": true
     },
     {
+      "file": "PG7267_卡爾德洛_Gemini.epub",
+      "title": "卡爾德洛",
+      "creator": "路易吉・卡普阿納",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/7267",
+      "description": "一個出身西西里山丘小鎮的孤兒，在木偶戲台、神父宅邸與製陶窯爐之間，用雙手一步步摸索自己的出路。",
+      "bytes": 994473,
+      "kb": 971.2,
+      "sha256": "2a4429c7b7be597933254ef3e43b9be5c588b50731b690fa5681133f899729a2",
+      "content_merkle_sha256": "be9e221a5a1f028a4be4b21970526d6b4059a398a9f60bf2ef651cc5d1fee227",
+      "download_url": "https://assets.gebolab.com/books/epub/pg7267.epub",
+      "origin_url": "https://gebolab.com/books/pg7267/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG72855_貝洛娜俱樂部的不愉快事件_Gemini.epub",
+      "title": "貝洛娜俱樂部的不愉快事件",
+      "creator": "桃樂絲・L・榭爾絲",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/72855",
+      "description": "一具坐在壁爐邊扶手椅上的遺體，竟牽動著超過五十萬英鎊的歸屬，而決定勝負的關鍵，只在十一月十一日上午十點三十七分前後的短短幾分鐘。",
+      "bytes": 1177527,
+      "kb": 1149.9,
+      "sha256": "e615391ba0a7c683241fb8b3ba92295f1ee80431e6fd3e3e232a049ee14215f9",
+      "content_merkle_sha256": "d70b15de92b668a3031a0242f0f71fdb2ab7fa31bd1eee4f93dfe93e2eaf4a93",
+      "download_url": "https://assets.gebolab.com/books/epub/pg72855.epub",
+      "origin_url": "https://gebolab.com/books/pg72855/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "PG73058_背德者_Gemini.epub",
       "title": "背德者",
       "creator": "安德烈・紀德",
@@ -7826,6 +9806,28 @@
       "has_cover": true
     },
     {
+      "file": "PG910_白牙_Gemini.epub",
+      "title": "白牙",
+      "creator": "傑克・倫敦",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/910",
+      "description": "從冰封荒野到人類營火，一隻半狼半犬的幼崽如何在吃與被吃之間辨認自己？",
+      "bytes": 1013047,
+      "kb": 989.3,
+      "sha256": "6182c424cf7190e27c24f02aafcbfe3853d2a83169a73f1ca675a298e7c6a44f",
+      "content_merkle_sha256": "9c56e48e0c41dd60cfec37cf8a9a2ca971f1019bbd3b455e5a62a58608a03360",
+      "download_url": "https://assets.gebolab.com/books/epub/pg910.epub",
+      "origin_url": "https://gebolab.com/books/pg910/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "PG9298_哈麗特・弗林的生與死.epub",
       "title": "哈麗特・弗林的生與死",
       "creator": "梅・辛克萊",
@@ -7906,6 +9908,28 @@
       "content_merkle_sha256": "400358fd8a72acd38a94a5c072e83e0587d8e97f18c1308f40e01c3ba964f33d",
       "download_url": "https://assets.gebolab.com/books/epub/pg94.epub",
       "origin_url": "https://gebolab.com/books/pg94/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "PG9498_越界者_Gemini.epub",
+      "title": "越界者",
+      "creator": "D・H・勞倫斯",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://www.gutenberg.org/ebooks/9498",
+      "description": "一把躺在海格特雜物室裡、值二十英鎊的小提琴，記下了一場只有五天的越界。",
+      "bytes": 1204632,
+      "kb": 1176.4,
+      "sha256": "05f84118180b6db0cd786a89d0d663a3ffa467fdc316d13e24e515c7b82b5874",
+      "content_merkle_sha256": "cde1f23e7511a9b0838e7fd6870770487e9fc65f4d203a5edb83ce0eb090c250",
+      "download_url": "https://assets.gebolab.com/books/epub/pg9498.epub",
+      "origin_url": "https://gebolab.com/books/pg9498/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -8132,6 +10156,94 @@
       "has_cover": true
     },
     {
+      "file": "RU_Chaadaev_0020_瘋人的辯護_Gemini.epub",
+      "title": "瘋人的辯護",
+      "creator": "彼得・恰達耶夫",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "http://az.lib.ru/c/chaadaew_p_j/text_0020.shtml",
+      "description": "一個被官方宣告為瘋子的人，用最冷靜的筆鋒向同胞證明：愛國不該閉上眼睛。",
+      "bytes": 763933,
+      "kb": 746.0,
+      "sha256": "c5057826c5f6ec6ac32b4fbdc7921d5b904f6d7d08557f34f7fb03e632f3adf9",
+      "content_merkle_sha256": "37a4fdb71e7acabbab431a972cc7c4550118e5ade636498d13fd6794cdf5ca0b",
+      "download_url": "https://assets.gebolab.com/books/epub/ru-chaadaev-0020.epub",
+      "origin_url": "https://gebolab.com/books/ru-chaadaev-0020/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "RU_Chekhov_0150_櫻桃園_Gemini.epub",
+      "title": "櫻桃園",
+      "creator": "安東・契訶夫",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "http://az.lib.ru/c/chehow_a_p/text_0150.shtml",
+      "description": "五月的櫻桃樹開得滿園雪白，清晨卻還結著零下三度的霜。",
+      "bytes": 859875,
+      "kb": 839.7,
+      "sha256": "d0c85b1570d0da0ac9a82c93d2a808012a24ba00a7cb128d9e4ce02613bb2c7f",
+      "content_merkle_sha256": "cf03e012f490d9315f4923270bb15714c5c764c2771a9d5e3731344be39ebf56",
+      "download_url": "https://assets.gebolab.com/books/epub/ru-chekhov-0150.epub",
+      "origin_url": "https://gebolab.com/books/ru-chekhov-0150/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "RU_Chekhov_1888step_草原_Gemini.epub",
+      "title": "草原",
+      "creator": "安東・契訶夫",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "http://az.lib.ru/c/chehow_a_p/text_1888_step.shtml",
+      "description": "一輛沒有彈簧的輕便馬車駛離小城，載著九歲男孩穿過烈日、夜色與雷雨，把整片七月草原的氣味與人聲攤開在眼前。",
+      "bytes": 916523,
+      "kb": 895.0,
+      "sha256": "af64bd98ff61e3603eb07c30ce1f42b88285b39536c1bab667c60b7b15dfe313",
+      "content_merkle_sha256": "29f721a5f67a02b7d81103fef7ae24eb59715bc90c638706a71598bd9ee13208",
+      "download_url": "https://assets.gebolab.com/books/epub/ru-chekhov-1888step.epub",
+      "origin_url": "https://gebolab.com/books/ru-chekhov-1888step/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "RU_Chekhov_1889skuchnaya_乏味的故事_Gemini.epub",
+      "title": "乏味的故事",
+      "creator": "安東・契訶夫",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "http://az.lib.ru/c/chehow_a_p/text_1889_skuchnaya_istoria.shtml",
+      "description": "當一個人的名聲比他自己還要響亮，卸下光環的日常只剩無聲的失眠。",
+      "bytes": 1025468,
+      "kb": 1001.4,
+      "sha256": "77ad7298fd7fc830feb2ec52394bf1fd99d0a5c41b5376e1107188e0c2a78218",
+      "content_merkle_sha256": "45ec7d797eb468661910db6000ee58096c3a7955b1a1da1c4fc3c80efda3989d",
+      "download_url": "https://assets.gebolab.com/books/epub/ru-chekhov-1889skuchnaya.epub",
+      "origin_url": "https://gebolab.com/books/ru-chekhov-1889skuchnaya/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "RU-Chekhov-1892palata_第六病房.epub",
       "title": "第六病房",
       "creator": "契訶夫",
@@ -8262,6 +10374,28 @@
       "has_cover": true
     },
     {
+      "file": "RU_Dostoevsky_0320_波波克_Gemini.epub",
+      "title": "波波克",
+      "creator": "費奧多爾・米哈伊洛維奇・杜斯妥也夫斯基",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "http://az.lib.ru/d/dostoewskij_f_m/text_0320.shtml",
+      "description": "當生前的體面隨著泥土合上，地底的聲音卻沒有打算就此安靜。",
+      "bytes": 933670,
+      "kb": 911.8,
+      "sha256": "8a764290743810b8bd7ad76ad63466e0cc59b50c689544eab8a1c02da2ce36d4",
+      "content_merkle_sha256": "f41b10cda548a6e7413818c2aaa35bc2fdf3f4e52b9c470752af33084ed28f0c",
+      "download_url": "https://assets.gebolab.com/books/epub/ru-dostoevsky-0320.epub",
+      "origin_url": "https://gebolab.com/books/ru-dostoevsky-0320/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "RU-Dostoevsky-0330_一個荒唐人的夢_Gemini.epub",
       "title": "一個荒唐人的夢",
       "creator": "費奧多爾・米哈伊洛維奇・杜斯妥也夫斯基",
@@ -8306,6 +10440,28 @@
       "has_cover": true
     },
     {
+      "file": "RU_Frank_krushenie_偶像的傾覆_Gemini.epub",
+      "title": "偶像的傾覆",
+      "creator": "謝苗・法蘭克",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "https://vehi.net/frank/kumiry.html",
+      "description": "當革命、政治、文化與道德理想相繼倒塌，一個失去所有依憑的靈魂還剩下什麼？",
+      "bytes": 957586,
+      "kb": 935.1,
+      "sha256": "ea46ea53d39b4c0caa98ac3f70b1340329ab6e86e1be8ae247c982cd7d2f4b86",
+      "content_merkle_sha256": "610a682b18f3115f7135cfdf6adacac9b5105d5d162def7f44bbf5fcf0c076f6",
+      "download_url": "https://assets.gebolab.com/books/epub/ru-frank-krushenie.epub",
+      "origin_url": "https://gebolab.com/books/ru-frank-krushenie/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "RU-Gogol-0050_維伊.epub",
       "title": "維伊",
       "creator": "果戈里",
@@ -8328,6 +10484,50 @@
       "has_cover": true
     },
     {
+      "file": "RU_Gogol_0070_欽差大臣_Gemini.epub",
+      "title": "欽差大臣",
+      "creator": "尼古拉・果戈里",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "http://az.lib.ru/g/gogolx_n_w/text_0070.shtml",
+      "description": "一封警告微服私訪的私信，就足以讓整座縣城的官員在鏡子前面現出原形。",
+      "bytes": 1027711,
+      "kb": 1003.6,
+      "sha256": "3522806a7b9b8a35620f7994d343a1e6030f02270e22ed0cf9c6ba4de66b4539",
+      "content_merkle_sha256": "4fdd90385feb0a0f738130292cc2301926a509cd26cc0f6c572a38d8ee4b5477",
+      "download_url": "https://assets.gebolab.com/books/epub/ru-gogol-0070.epub",
+      "origin_url": "https://gebolab.com/books/ru-gogol-0070/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "RU_Gogol_0090_涅瓦大街_Gemini.epub",
+      "title": "涅瓦大街",
+      "creator": "尼古拉・果戈里",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "http://az.lib.ru/g/gogolx_n_w/text_0090.shtml",
+      "description": "天色一暗，彼得堡最光鮮的大道便讓所有人的影子在牆壁和路面上拉長閃晃。",
+      "bytes": 1009207,
+      "kb": 985.6,
+      "sha256": "01bedcfab01c3aa64deec76a266b1473debf4fd6f5f02b3896574992b6b44dd2",
+      "content_merkle_sha256": "c3ed3a1961a4ce081929718f12c683134bd8556eabee9712991d130d7b776765",
+      "download_url": "https://assets.gebolab.com/books/epub/ru-gogol-0090.epub",
+      "origin_url": "https://gebolab.com/books/ru-gogol-0090/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "RU-Gogol-0100_鼻子.epub",
       "title": "鼻子",
       "creator": "果戈里",
@@ -8343,6 +10543,28 @@
       "content_merkle_sha256": "dec2c5b6b27e50f0a2a2718cbeef40357756de81646e4c818a79da8958cdaea7",
       "download_url": "https://assets.gebolab.com/books/epub/ru-gogol-0100.epub",
       "origin_url": "https://gebolab.com/books/ru-gogol-0100/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "RU_Gogol_0110_畫像_Gemini.epub",
+      "title": "畫像",
+      "creator": "尼古拉・果戈里",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "http://az.lib.ru/g/gogolx_n_w/text_0110.shtml",
+      "description": "一雙彷彿從畫布裡直視活人的眼睛，迫使畫家在才華與名利之間正面對決。",
+      "bytes": 973672,
+      "kb": 950.9,
+      "sha256": "31abcded14c952de2399c1defcee1e91aee1f0afccf693ac521e8c33e07b7030",
+      "content_merkle_sha256": "e8f1d92e8f42042d6967f9e257b2b475723981decdba69c7fc3f399652fc5f12",
+      "download_url": "https://assets.gebolab.com/books/epub/ru-gogol-0110.epub",
+      "origin_url": "https://gebolab.com/books/ru-gogol-0110/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -8568,6 +10790,28 @@
       "has_cover": true
     },
     {
+      "file": "RU_Rozanov_apokalipsis_我們時代的啟示錄_Gemini.epub",
+      "title": "我們時代的啟示錄",
+      "creator": "瓦西里・瓦西里耶維奇・羅扎諾夫",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "http://az.lib.ru/r/rozanow_w_w/text_1918_apokalipsis.shtml",
+      "description": "當帝國與教會彷彿在一夕之間散盡，一個挨餓受凍的老人還能靠什麼守住溫熱的生活？",
+      "bytes": 1010008,
+      "kb": 986.3,
+      "sha256": "2076451aa657432896e52d6e1a795f95edf67f44744f7de31822f54b76bdcd9a",
+      "content_merkle_sha256": "68397557344da8498373c1688ec4c87513d5af50159d91339ab792e56b8308c2",
+      "download_url": "https://assets.gebolab.com/books/epub/ru-rozanov-apokalipsis.epub",
+      "origin_url": "https://gebolab.com/books/ru-rozanov-apokalipsis/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "RU-Rozanov-listya_落葉.epub",
       "title": "落葉",
       "creator": "羅札諾夫",
@@ -8584,6 +10828,50 @@
       "content_merkle_sha256": "9fda69618cde7ebe5dd142ab609802e973b822fe1a1366531ba796f8da6ba8db",
       "download_url": "https://assets.gebolab.com/books/epub/ru-rozanov-listya.epub",
       "origin_url": "https://gebolab.com/books/ru-rozanov-listya/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "RU_Rozanov_uedinennoe_孤獨集_Gemini.epub",
+      "title": "孤獨集",
+      "creator": "瓦西里・羅扎諾夫",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "http://az.lib.ru/r/rozanow_w_w/text_1912_uedinennoe.shtml",
+      "description": "把還沒來得及修飾的念頭留在紙上，讓書頁保留手稿的體溫。",
+      "bytes": 992023,
+      "kb": 968.8,
+      "sha256": "94859965983503ffc53c6ffeb82f02c31a0f02f394f1478dd33132aa0ff92282",
+      "content_merkle_sha256": "982d3b6e3804a744666c397d64417bb5fb173dbdcc34f04f1a321e0301db9ae7",
+      "download_url": "https://assets.gebolab.com/books/epub/ru-rozanov-uedinennoe.epub",
+      "origin_url": "https://gebolab.com/books/ru-rozanov-uedinennoe/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "RU_Tolstoy_0039_家庭幸福_Gemini.epub",
+      "title": "家庭幸福",
+      "creator": "列夫・托爾斯泰",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "http://az.lib.ru/t/tolstoj_lew_nikolaewich/text_0039.shtml",
+      "description": "一部寫於作者三十歲的中篇小說，從十七歲少女的眼睛裡，看著年齡相差近二十歲的兩個人，如何走過戀愛與婚姻。",
+      "bytes": 994946,
+      "kb": 971.6,
+      "sha256": "53a395e5d49766ad3ea377fa1b8050ac7f37e3572b1546755c4e60b54cbc0ba5",
+      "content_merkle_sha256": "96d6768298e0c2a6e46ce772941eae7473ec65f499dce928fc2b1edf61db959b",
+      "download_url": "https://assets.gebolab.com/books/epub/ru-tolstoy-0039.epub",
+      "origin_url": "https://gebolab.com/books/ru-tolstoy-0039/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
@@ -8677,6 +10965,28 @@
       "has_cover": true
     },
     {
+      "file": "RU_Tolstoy_0440_懺悔錄_Gemini.epub",
+      "title": "懺悔錄",
+      "creator": "列夫・托爾斯泰",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "http://az.lib.ru/t/tolstoj_lew_nikolaewich/text_0440.shtml",
+      "description": "把房間裡的繩索拿出去、不再帶槍去打獵的那個人，當時不到五十歲，正擁有世人眼中的一切完美幸福。",
+      "bytes": 1061282,
+      "kb": 1036.4,
+      "sha256": "711437e277f7b13172168045af0f5cd2486741005e5d04193f00ba106b6a9d72",
+      "content_merkle_sha256": "33d797cf00d8042f54855f632ddac57cfa1a8fc5323f0520af9802f969ea8dc6",
+      "download_url": "https://assets.gebolab.com/books/epub/ru-tolstoy-0440.epub",
+      "origin_url": "https://gebolab.com/books/ru-tolstoy-0440/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
       "file": "RU-Turgenev-0010_羅亭_Gemini.epub",
       "title": "羅亭",
       "creator": "伊凡・屠格涅夫",
@@ -8737,6 +11047,28 @@
       "content_merkle_sha256": "109e8a2ae3609ca934a46dcb15b9057f650d684f32adfe7348e376f53bfdcd38",
       "download_url": "https://assets.gebolab.com/books/epub/ru-turgenev-0120.epub",
       "origin_url": "https://gebolab.com/books/ru-turgenev-0120/",
+      "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
+      "license_url": "https://gebolab.com/ai/reading-covenant.json",
+      "omission_count": 0,
+      "has_cover": true
+    },
+    {
+      "file": "RU_Zamyatin_0025_島民_Gemini.epub",
+      "title": "島民",
+      "creator": "葉夫根尼・薩米爾欽",
+      "contributors": [
+        "AI 翻譯（Gemini）",
+        "陳般若（編輯審訂）"
+      ],
+      "language": "zh-TW",
+      "source": "http://az.lib.ru/z/zamjatin_e_i/text_0025.shtml",
+      "description": "把人世過成一張張作息表，齒輪只要掉進一顆異物，整台機器就會停擺。",
+      "bytes": 996492,
+      "kb": 973.1,
+      "sha256": "cfddfdc87ec41a899e18f79f3479627a1f2ad3477c04f0c2016697c8cdea274a",
+      "content_merkle_sha256": "6fcbe5860219faf3f8fe124e89401a1f767d067bf5598e1fdb0bf91ef75bbd6a",
+      "download_url": "https://assets.gebolab.com/books/epub/ru-zamyatin-0025.epub",
+      "origin_url": "https://gebolab.com/books/ru-zamyatin-0025/",
       "license": "Copyright © 2026 GeboLab. All Rights Reserved.",
       "license_url": "https://gebolab.com/ai/reading-covenant.json",
       "omission_count": 0,
